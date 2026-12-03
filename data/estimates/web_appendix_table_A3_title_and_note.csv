@@ -1,0 +1,3 @@
+key,value,type
+title,"RESEARCH ARTICLES BY THE KIND OF FULL TEXT OBTAINED, BY JOURNAL",text
+note,"Articles. Publisher's PDF or XML: the publisher's PDF or, for IJRM, the publisher's full-text XML; a PDF obtained after the first pages were checked is counted by the source from which we obtained it. Other or unclear source: a PDF whose first page does not show who made it. No full text: the articles whose text we could not obtain. Each row adds up to its research articles.",text

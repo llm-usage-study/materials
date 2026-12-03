@@ -1,0 +1,83 @@
+Part,Journal,Year,Passed,Did not pass,To be cut again,Not cut,PDF is not the article,Not checked,Total
+"Abstract, introduction and background",JCP,2019,3,4,9,33,0,1,50
+"Abstract, introduction and background",JCP,2020,1,4,1,33,0,2,41
+"Abstract, introduction and background",JCP,2021,6,6,5,39,0,0,56
+"Abstract, introduction and background",JCP,2022,1,1,6,33,0,0,41
+"Abstract, introduction and background",JCP,2023,2,0,0,51,0,0,53
+"Abstract, introduction and background",JCP,2024,2,0,0,37,0,0,39
+"Abstract, introduction and background",JCP,2025,0,2,0,29,0,0,31
+"Abstract, introduction and background",JCP,2026,0,1,0,19,0,0,20
+"Abstract, introduction and background",JCR,2019,3,5,1,29,0,2,40
+"Abstract, introduction and background",JCR,2020,9,8,0,29,0,1,47
+"Abstract, introduction and background",JCR,2021,4,7,2,54,1,0,68
+"Abstract, introduction and background",JCR,2022,5,7,1,35,1,0,49
+"Abstract, introduction and background",JCR,2023,4,1,0,54,0,0,59
+"Abstract, introduction and background",JCR,2024,1,3,0,66,0,0,70
+"Abstract, introduction and background",JCR,2025,3,1,0,62,0,0,66
+"Abstract, introduction and background",JCR,2026,1,0,0,35,0,0,36
+"Abstract, introduction and background",JM,2019,4,6,1,29,0,1,41
+"Abstract, introduction and background",JM,2020,3,3,2,44,1,1,54
+"Abstract, introduction and background",JM,2021,6,6,4,53,0,2,71
+"Abstract, introduction and background",JM,2022,2,5,2,29,0,0,38
+"Abstract, introduction and background",JM,2023,1,1,0,43,0,0,45
+"Abstract, introduction and background",JM,2024,1,0,0,42,0,0,43
+"Abstract, introduction and background",JM,2025,2,0,0,65,0,0,67
+"Abstract, introduction and background",JM,2026,2,1,0,77,1,1,82
+"Abstract, introduction and background",JMR,2019,8,5,2,48,0,0,63
+"Abstract, introduction and background",JMR,2020,4,7,0,51,0,1,63
+"Abstract, introduction and background",JMR,2021,8,4,3,45,1,0,61
+"Abstract, introduction and background",JMR,2022,3,6,4,59,0,2,74
+"Abstract, introduction and background",JMR,2023,6,0,0,65,0,0,71
+"Abstract, introduction and background",JMR,2024,0,0,0,34,0,0,34
+"Abstract, introduction and background",JMR,2025,2,0,0,56,0,0,58
+"Abstract, introduction and background",JMR,2026,1,0,0,61,0,0,62
+"Abstract, introduction and background",Marketing Science,2019,5,7,5,44,0,0,61
+"Abstract, introduction and background",Marketing Science,2020,8,7,6,36,0,0,57
+"Abstract, introduction and background",Marketing Science,2021,2,1,1,7,0,0,11
+"Abstract, introduction and background",Marketing Science,2022,5,2,3,5,1,0,16
+"Abstract, introduction and background",Marketing Science,2023,1,0,0,18,0,0,19
+"Abstract, introduction and background",Marketing Science,2024,3,2,0,57,0,0,62
+"Abstract, introduction and background",Marketing Science,2025,2,2,0,48,0,0,52
+"Abstract, introduction and background",Marketing Science,2026,4,1,0,49,0,0,54
+"Abstract, introduction and background",All,All,128,116,58,1703,6,14,2025
+General discussion,JCP,2019,4,2,10,33,0,1,50
+General discussion,JCP,2020,2,2,2,33,0,2,41
+General discussion,JCP,2021,9,4,4,39,0,0,56
+General discussion,JCP,2022,1,3,4,33,0,0,41
+General discussion,JCP,2023,2,0,0,51,0,0,53
+General discussion,JCP,2024,2,0,0,37,0,0,39
+General discussion,JCP,2025,1,1,0,29,0,0,31
+General discussion,JCP,2026,1,0,0,19,0,0,20
+General discussion,JCR,2019,3,6,0,29,0,2,40
+General discussion,JCR,2020,7,8,2,29,0,1,47
+General discussion,JCR,2021,2,6,5,54,1,0,68
+General discussion,JCR,2022,6,6,1,35,1,0,49
+General discussion,JCR,2023,5,0,0,54,0,0,59
+General discussion,JCR,2024,3,1,0,66,0,0,70
+General discussion,JCR,2025,4,0,0,62,0,0,66
+General discussion,JCR,2026,1,0,0,35,0,0,36
+General discussion,JM,2019,4,3,4,29,0,1,41
+General discussion,JM,2020,2,2,4,44,1,1,54
+General discussion,JM,2021,6,5,5,53,0,2,71
+General discussion,JM,2022,3,3,3,29,0,0,38
+General discussion,JM,2023,1,1,0,43,0,0,45
+General discussion,JM,2024,1,0,0,42,0,0,43
+General discussion,JM,2025,1,1,0,65,0,0,67
+General discussion,JM,2026,2,1,0,77,1,1,82
+General discussion,JMR,2019,7,4,4,48,0,0,63
+General discussion,JMR,2020,3,5,3,51,0,1,63
+General discussion,JMR,2021,8,1,6,45,1,0,61
+General discussion,JMR,2022,4,3,6,59,0,2,74
+General discussion,JMR,2023,5,1,0,65,0,0,71
+General discussion,JMR,2024,0,0,0,34,0,0,34
+General discussion,JMR,2025,2,0,0,56,0,0,58
+General discussion,JMR,2026,1,0,0,61,0,0,62
+General discussion,Marketing Science,2019,4,4,9,44,0,0,61
+General discussion,Marketing Science,2020,9,4,8,36,0,0,57
+General discussion,Marketing Science,2021,2,1,1,7,0,0,11
+General discussion,Marketing Science,2022,2,8,0,5,1,0,16
+General discussion,Marketing Science,2023,1,0,0,18,0,0,19
+General discussion,Marketing Science,2024,4,1,0,57,0,0,62
+General discussion,Marketing Science,2025,4,0,0,48,0,0,52
+General discussion,Marketing Science,2026,5,0,0,49,0,0,54
+General discussion,All,All,134,87,81,1703,6,14,2025

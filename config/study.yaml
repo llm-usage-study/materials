@@ -1,0 +1,232 @@
+# Every choice of the study that the figure and table scripts read.
+study: llm-usage-marketing
+window:
+  start: 2019-01-01
+  end: 2026-12-01
+chatgpt_launch: 2022-11-30
+baseline:
+  start: 2019-01-01
+  end: 2022-12-31
+  fit:
+    start: 2019-01-01
+    end: 2021-12-31
+  validation:
+    start: 2022-01-01
+    end: 2022-11-30
+sections:
+- abstract
+- introduction
+- theory
+- general_discussion
+journals:
+- code: jcr
+  name: Journal of Consumer Research
+  issn:
+    print: 0093-5301
+    electronic: 1537-5277
+- code: jcp
+  name: Journal of Consumer Psychology
+  issn:
+    print: 1057-7408
+    electronic: 1532-7663
+- code: jmr
+  name: Journal of Marketing Research
+  issn:
+    print: 0022-2437
+    electronic: 1547-7193
+- code: jm
+  name: Journal of Marketing
+  issn:
+    print: 0022-2429
+    electronic: 1547-7185
+- code: mksc
+  name: Marketing Science
+  issn:
+    print: 0732-2399
+    electronic: 1526-548X
+- code: jams
+  name: Journal of the Academy of Marketing Science
+  issn:
+    print: 0092-0703
+    electronic: 1552-7824
+- code: ijrm
+  name: International Journal of Research in Marketing
+  issn:
+    print: 0167-8116
+    electronic: 1873-8001
+census:
+  frequent_author_papers: 2
+  scored_classes:
+  - research article
+  - review or meta-analysis
+estimate:
+  seed: 20261201
+  bootstrap: 1000
+  interval: 0.95
+  groups:
+  - journal
+  - half_year
+model_text:
+  models:
+  - id: gpt-4o-2024-08-06
+    family: chatgpt
+    settings:
+      temperature: 1.0
+      top_p: 1.0
+      frequency_penalty: 0.0
+      presence_penalty: 0.0
+      max_completion_tokens: 2048
+  - id: gpt-4.1-2025-04-14
+    family: chatgpt
+    settings:
+      temperature: 1.0
+      top_p: 1.0
+      frequency_penalty: 0.0
+      presence_penalty: 0.0
+      max_completion_tokens: 2048
+  - id: gpt-5-2025-08-07
+    family: chatgpt
+    settings:
+      reasoning_effort: low
+      max_completion_tokens: 8192
+  - id: claude-opus-4-5
+    family: claude
+  - id: claude-sonnet-4-6
+    family: claude
+  - id: claude-sonnet-5-5
+    family: claude
+  - id: Gemini 4 Neon (Low)
+    family: gemini
+  - id: Gemini 4 Hydrogen (Low)
+    family: gemini
+  prompts:
+    liang_outline: prompts/liang_outline.txt
+    liang_expand: prompts/liang_expand.txt
+    proofread: prompts/cfv_proofread.txt
+    edit: prompts/cfv_edit.txt
+    rewrite: prompts/cfv_rewrite.txt
+    from_paper: prompts/cfv_from_paper.txt
+  census: data/census/census.csv
+  draw_journals:
+  - jcr
+  - jcp
+  - jmr
+  - jm
+  - mksc
+pangram:
+  model: pangram-4.1
+  version: '4.1'
+  after_main:
+    journals:
+    - jams
+    - ijrm
+    release: true
+    seed: 20261201
+detectors:
+  list:
+  - name: binoculars
+    models:
+    - tiiuae/falcon-7b@ec89142b67d748a1865ea4451372db8313ada0d8
+    - tiiuae/falcon-7b-instruct@8782b5c5d8c9290412416618f36a133653e85285
+    revision: ec89142b+8782b5c5
+    direction: lower_is_ai
+    threshold: 0.8536432310785527
+  - name: fast_detectgpt
+    models:
+    - tiiuae/falcon-7b@ec89142b67d748a1865ea4451372db8313ada0d8
+    - tiiuae/falcon-7b-instruct@8782b5c5d8c9290412416618f36a133653e85285
+    revision: ec89142b+8782b5c5
+    direction: higher_is_ai
+    threshold: 0.5
+  - name: radar
+    models:
+    - TrustSafeAI/RADAR-Vicuna-7B@4ff1f23a69a36aa1df47b0933be6279f1b896c9b
+    revision: 4ff1f23a
+    direction: higher_is_ai
+    threshold: 0.5
+  - name: desklib
+    models:
+    - desklib/ai-text-detector-v1.01@5fdea974cd4287c61674951ec78803aa274e2fb7
+    revision: 5fdea974
+    direction: higher_is_ai
+    threshold: 0.5
+  - name: gpttrace
+    models:
+    - nakas/gpttrace-v8s-1b@ac748e32ca8c90bb8858fadc427757728e27b063
+    revision: ac748e32
+    direction: higher_is_ai
+    threshold: 9.3
+  - name: tmr
+    models:
+    - Oxidane/tmr-ai-text-detector@0ceddea903015ef99cbaa040a4d8a216aed9c683
+    revision: 0ceddea9
+    direction: higher_is_ai
+    threshold: 0.5
+  - name: fakespot
+    models:
+    - fakespot-ai/roberta-base-ai-text-detection-v1@f9cdb14d1f8b105f597d80fa7b56f20c6ea0e9db
+    revision: f9cdb14d
+    direction: higher_is_ai
+    threshold: 0.5
+  - name: superannotate
+    models:
+    - SuperAnnotate/ai-detector@74b2b8580915c202607c09f64f8170eaa87a6a14
+    revision: 74b2b858
+    direction: higher_is_ai
+    threshold: 0.7
+  - name: hc3
+    models:
+    - Hello-SimpleAI/chatgpt-detector-roberta@d2b342c61775d5dd0221808a79983ed3b86ffd86
+    revision: d2b342c6
+    direction: higher_is_ai
+    threshold: 0.5
+  - name: openai_gpt2
+    models:
+    - openai-community/roberta-large-openai-detector@38f3e0ccf205e9c4e0b38ae9d75ec948141bf832
+    revision: 38f3e0cc
+    direction: higher_is_ai
+    threshold: 0.5
+  - name: econ_ai_detector
+    models:
+    - paulgp/econ-ai-detector@11285447a3ccdc300bef25bc0a4a1eb42fd489cb
+    - paulgp85/econ-ai-detector-distilroberta-v3@fb7fb8b27bb9014f588fc79fdf2092167b38e7de
+    revision: 11285447+fb7fb8b2
+    direction: higher_is_ai
+    threshold: 7.4827
+figures:
+  family: pooled
+  vocabulary: all
+  fig1_section: front
+  fig1_markers_section: front
+  fig2_vocabularies:
+  - all
+  - adjectives
+  - adverbs
+  - verbs
+  fig3_sections:
+  - front
+  - general_discussion
+  fig4_section: front
+  fig5_section: front
+  fig5_per: 1000000
+  fig5_signs:
+    kept: []
+    dropped: []
+  wa_c3_cut_offs:
+  - 0.5
+  - 0.7
+  - 0.9
+  - 0.95
+  - 0.99
+  pangram_class_order:
+  - human
+  - assisted
+  - generated
+  caldara_cuts:
+  - 0.2
+  - 0.5
+  gartenberg_bands:
+  - 0.15
+  - 0.3
+  - 0.7
+  llm_topic_column: about_language_models

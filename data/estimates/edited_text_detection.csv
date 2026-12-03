@@ -1,0 +1,674 @@
+measure,condition,model,family,section,vocabulary,n_paragraphs,value,lo,hi
+estimate,language_edit,all,,abstract,all,75,0.3202722694426562,0.20316772196775357,0.4477242708565265
+estimate,language_edit,all,chatgpt,abstract,all,25,0.3266325877079583,0.11752682422380127,0.5427761234375418
+estimate,language_edit,all,claude,abstract,all,25,0.2408168902251067,0.04105673466992381,0.4687147617537816
+estimate,language_edit,all,gemini,abstract,all,25,0.39621695120296563,0.18873430404581146,0.6176906049225712
+estimate,outline,all,,abstract,all,73,1.0,0.9765803665998956,1.0
+estimate,outline,all,chatgpt,abstract,all,23,1.0,0.957430778902862,1.0
+estimate,outline,all,claude,abstract,all,25,1.0,0.9490195619555918,1.0
+estimate,outline,all,gemini,abstract,all,25,1.0,0.9174164450902269,1.0
+estimate,original,all,,abstract,all,75,0.0,0.0,0.053965926621578356
+estimate,original,all,chatgpt,abstract,all,25,0.0,0.0,0.021987028328473296
+estimate,original,all,claude,abstract,all,25,0.0,0.0,0.10316872789671772
+estimate,original,all,gemini,abstract,all,25,0.05157595406341562,0.0,0.20412010912117004
+estimate,proofread,all,,abstract,all,75,0.0,0.0,0.061982874752008914
+estimate,proofread,all,chatgpt,abstract,all,25,0.0,0.0,0.030374489927593475
+estimate,proofread,all,claude,abstract,all,25,0.0,0.0,0.12083930774647393
+estimate,proofread,all,gemini,abstract,all,25,0.05183926633071185,0.0,0.20125666665861472
+estimate,rewrite,all,,abstract,all,71,0.8297075925423811,0.7324187340628929,0.9204872499150581
+estimate,rewrite,all,chatgpt,abstract,all,25,0.5347622927124037,0.389849275960279,0.6889282174200076
+estimate,rewrite,all,claude,abstract,all,23,0.8816233078791759,0.7036879928265103,1.0
+estimate,rewrite,all,gemini,abstract,all,23,1.0,0.8855819054965689,1.0
+estimate,language_edit,all,,abstract,adjectives,75,0.12722363194804412,0.0,0.3564772841761833
+estimate,outline,all,,abstract,adjectives,73,1.0,0.8738762860570395,1.0
+estimate,original,all,,abstract,adjectives,75,0.0,0.0,0.12177848225767042
+estimate,proofread,all,,abstract,adjectives,75,0.0,0.0,0.12461093671444187
+estimate,rewrite,all,,abstract,adjectives,71,0.6579412088444544,0.4435509380492685,0.8640904414057557
+estimate,language_edit,all,,introduction,all,77,0.27928624663708257,0.1660538071190486,0.40467840293091845
+estimate,language_edit,all,chatgpt,introduction,all,25,0.30254149930183316,0.10947711016589087,0.5413720112537842
+estimate,language_edit,all,claude,introduction,all,26,0.2175893846119123,0.008951827271992072,0.4251810013994582
+estimate,language_edit,all,gemini,introduction,all,26,0.3140492628250238,0.1283339454142055,0.5428195711637877
+estimate,outline,all,,introduction,all,75,0.9813274157388255,0.9247163315561325,1.0
+estimate,outline,all,chatgpt,introduction,all,25,0.9646727020610739,0.8253363259141012,1.0
+estimate,outline,all,claude,introduction,all,24,0.9874010526912933,0.9178827301287118,1.0
+estimate,outline,all,gemini,introduction,all,26,0.9929182693161006,0.9173697727644236,1.0
+estimate,original,all,,introduction,all,77,0.0,0.0,0.07312941175907679
+estimate,original,all,chatgpt,introduction,all,25,0.0,0.0,0.04974099579715259
+estimate,original,all,claude,introduction,all,26,0.012660311614483057,0.0,0.14676110460653669
+estimate,original,all,gemini,introduction,all,26,0.02416378192872235,0.0,0.20367060539885562
+estimate,proofread,all,,introduction,all,77,0.0,0.0,0.07275617849799818
+estimate,proofread,all,chatgpt,introduction,all,25,0.0,0.0,0.05245889980652259
+estimate,proofread,all,claude,introduction,all,26,0.01368708755340058,0.0,0.14762180127587649
+estimate,proofread,all,gemini,introduction,all,26,0.02454120131502444,0.0,0.19832488444679697
+estimate,rewrite,all,,introduction,all,75,0.7157377399157224,0.5952143078519386,0.8233684984415092
+estimate,rewrite,all,chatgpt,introduction,all,25,0.4281817869647321,0.21562132589521235,0.6644055771976285
+estimate,rewrite,all,claude,introduction,all,26,0.7520126837135789,0.5539243501460304,0.9092409421957914
+estimate,rewrite,all,gemini,introduction,all,24,0.9126055812835655,0.7723555982467352,1.0
+estimate,language_edit,all,,introduction,adjectives,77,0.20847171880408247,0.050062570722450385,0.3778351361355759
+estimate,outline,all,,introduction,adjectives,75,0.9082061949739992,0.7763348052139459,1.0
+estimate,original,all,,introduction,adjectives,77,0.01377368328390459,0.0,0.16949920956675255
+estimate,proofread,all,,introduction,adjectives,77,0.007024875993837574,0.0,0.17440517133191807
+estimate,rewrite,all,,introduction,adjectives,75,0.4681549848915481,0.3088664259581895,0.6465247716927719
+estimate,language_edit,all,,theory,all,77,0.31692577399622474,0.1761018540277311,0.45941881523976696
+estimate,language_edit,all,chatgpt,theory,all,27,0.36740039410062586,0.13102321826231814,0.6473691742198185
+estimate,language_edit,all,claude,theory,all,25,0.334614992824804,0.06235383634534043,0.6006890301506741
+estimate,language_edit,all,gemini,theory,all,25,0.25254470011142927,0.021948768862353942,0.4833356760604867
+estimate,outline,all,,theory,all,75,0.9876400961253071,0.9323971075342842,1.0
+estimate,outline,all,chatgpt,theory,all,25,0.9914868753101658,0.9030015271759095,1.0
+estimate,outline,all,claude,theory,all,25,0.9218542573502672,0.7814523939794468,1.0
+estimate,outline,all,gemini,theory,all,25,1.0,1.0,1.0
+estimate,original,all,,theory,all,77,0.060537629249141696,0.0,0.17460050767306518
+estimate,original,all,chatgpt,theory,all,27,0.015495594052763581,0.0,0.1757469018415299
+estimate,original,all,claude,theory,all,25,0.1250327550412404,0.0,0.33649925562102834
+estimate,original,all,gemini,theory,all,25,0.043725076633046984,0.0,0.2373667693918362
+estimate,proofread,all,,theory,all,77,0.06183931460841573,0.0,0.18172958663518285
+estimate,proofread,all,chatgpt,theory,all,27,0.018561453533191313,0.0,0.1927110177314215
+estimate,proofread,all,claude,theory,all,25,0.12710059556347875,0.0,0.34521262443293255
+estimate,proofread,all,gemini,theory,all,25,0.04286448846850364,0.0,0.23685860160109382
+estimate,rewrite,all,,theory,all,76,0.8424250160109862,0.7328388856001976,0.9370539053255711
+estimate,rewrite,all,chatgpt,theory,all,27,0.689081036982175,0.4457362765403138,0.884892071234855
+estimate,rewrite,all,claude,theory,all,25,0.831913994019911,0.655204758633451,0.9672223365143103
+estimate,rewrite,all,gemini,theory,all,24,1.0,0.9395595484469548,1.0
+estimate,language_edit,all,,theory,adjectives,77,0.1182292865968364,0.0,0.3108791247171462
+estimate,outline,all,,theory,adjectives,75,0.855342314351516,0.7109886472037341,0.9715021277267256
+estimate,original,all,,theory,adjectives,77,0.0,0.0,0.10372880292051219
+estimate,proofread,all,,theory,adjectives,77,0.0,0.0,0.10406330294143963
+estimate,rewrite,all,,theory,adjectives,76,0.5434933890130161,0.34065107621976704,0.7541313745731629
+estimate,language_edit,all,,general_discussion,all,79,0.19944022396715505,0.1023451534985361,0.3010963188244795
+estimate,language_edit,all,chatgpt,general_discussion,all,26,0.11548656112669761,0.0,0.2904290775791101
+estimate,language_edit,all,claude,general_discussion,all,26,0.2714098058591745,0.11828705976769877,0.4188019511376065
+estimate,language_edit,all,gemini,general_discussion,all,27,0.22615030449267534,0.03957663383568463,0.44773716741268765
+estimate,outline,all,,general_discussion,all,74,0.9839914245394784,0.9391886359028577,1.0
+estimate,outline,all,chatgpt,general_discussion,all,21,1.0,0.9447772412159962,1.0
+estimate,outline,all,claude,general_discussion,all,26,0.9613049947164496,0.8599067987656028,1.0
+estimate,outline,all,gemini,general_discussion,all,27,0.990511589689428,0.92399273172539,1.0
+estimate,original,all,,general_discussion,all,79,0.0,0.0,0.03702807560820453
+estimate,original,all,chatgpt,general_discussion,all,26,0.0,0.0,0.011253999202396643
+estimate,original,all,claude,general_discussion,all,26,0.009084797731680293,0.0,0.12476941276911548
+estimate,original,all,gemini,general_discussion,all,27,0.01156277582571345,0.0,0.11359038777916121
+estimate,proofread,all,,general_discussion,all,78,0.0,0.0,0.03361862166652118
+estimate,proofread,all,chatgpt,general_discussion,all,26,0.0,0.0,0.007001417621912173
+estimate,proofread,all,claude,general_discussion,all,25,0.010962454775594222,0.0,0.14336242131930432
+estimate,proofread,all,gemini,general_discussion,all,27,0.011669223099168204,0.0,0.11591122341196117
+estimate,rewrite,all,,general_discussion,all,77,0.7343144627185624,0.6306161895642091,0.8444318675379833
+estimate,rewrite,all,chatgpt,general_discussion,all,26,0.4337790824998917,0.28791329242632324,0.6076083936559061
+estimate,rewrite,all,claude,general_discussion,all,25,0.844957922789651,0.711232046031281,0.9809973310175686
+estimate,rewrite,all,gemini,general_discussion,all,26,0.9224928959985061,0.7096261226646111,1.0
+estimate,language_edit,all,,general_discussion,adjectives,79,0.13965011500260655,0.0,0.2973607481943566
+estimate,outline,all,,general_discussion,adjectives,74,0.8896497071840026,0.7648195988049573,0.9914963220357335
+estimate,original,all,,general_discussion,adjectives,79,0.0,0.0,0.09740254954629333
+estimate,proofread,all,,general_discussion,adjectives,78,0.0,0.0,0.10305758641268059
+estimate,rewrite,all,,general_discussion,adjectives,77,0.49473781722921006,0.2952974335492099,0.7092932258032536
+estimate,language_edit,all,,front,all,229,0.3055092664929462,0.22691830154898845,0.38974259576369114
+estimate,language_edit,all,chatgpt,front,all,77,0.3316905885595476,0.21051804577964078,0.45837287940283394
+estimate,language_edit,all,claude,front,all,76,0.2604548628451077,0.12173267972046584,0.40137251748305997
+estimate,language_edit,all,gemini,front,all,76,0.32389925949339415,0.17839390758359266,0.48242750025223985
+estimate,outline,all,,front,all,223,0.9923644606215611,0.9689341122151512,1.0
+estimate,outline,all,chatgpt,front,all,73,0.9900053174413148,0.9475050555469273,1.0
+estimate,outline,all,claude,front,all,74,0.9784571748500557,0.9220058196037424,1.0
+estimate,outline,all,gemini,front,all,76,1.0,0.9868187824565497,1.0
+estimate,original,all,,front,all,229,0.009440038026537697,0.0,0.063333617696757
+estimate,original,all,chatgpt,front,all,77,0.0,0.0,0.02394342266333979
+estimate,original,all,claude,front,all,76,0.030896849668898586,0.0,0.13005140559335057
+estimate,original,all,gemini,front,all,76,0.03881607676919454,0.0,0.15034711374842308
+estimate,proofread,all,,front,all,229,0.010223235702185344,0.0,0.06344975401135912
+estimate,proofread,all,chatgpt,front,all,77,0.0,0.0,0.03434968214837003
+estimate,proofread,all,claude,front,all,76,0.03187896802949964,0.0,0.1316205852376473
+estimate,proofread,all,gemini,front,all,76,0.03870655291021278,0.0,0.1516354173949231
+estimate,rewrite,all,,front,all,222,0.7970064529583246,0.7270040822179702,0.8625377559838665
+estimate,rewrite,all,chatgpt,front,all,77,0.555589145292913,0.41958622655171224,0.6899043394876987
+estimate,rewrite,all,claude,front,all,74,0.8211639363103541,0.7292222729463479,0.9103278894367953
+estimate,rewrite,all,gemini,front,all,71,0.9780644547332716,0.9105511895944176,1.0
+estimate,language_edit,all,,front,adjectives,229,0.15765418444496254,0.0430787046847667,0.28565171250576743
+estimate,outline,all,,front,adjectives,223,0.91472688055682,0.8341904420089189,0.9904004828974621
+estimate,original,all,,front,adjectives,229,0.0,0.0,0.07409549092261566
+estimate,proofread,all,,front,adjectives,229,0.0,0.0,0.07644601093206616
+estimate,rewrite,all,,front,adjectives,222,0.5517584705788973,0.4382134892123501,0.6575567341804002
+pangram_ai,language_edit,all,,front,,101,0.003996270147861996,0.0,0.012894095411242142
+pangram_assisted,language_edit,all,,front,,101,0.38783801785000666,0.28770727307495675,0.4918867035835626
+pangram_ai,language_edit,all,,general_discussion,,38,0.0,0.0,0.0
+pangram_assisted,language_edit,all,,general_discussion,,38,0.5203989120580236,0.35645713510342536,0.6712170852729644
+pangram_ai,language_edit,all,,abstract,,33,0.0,0.0,0.0
+pangram_assisted,language_edit,all,,abstract,,33,0.4485492881600288,0.30107980864559813,0.5975634087809754
+pangram_ai,language_edit,all,,introduction,,35,0.01252871163082063,0.0,0.04012729858504547
+pangram_assisted,language_edit,all,,introduction,,35,0.3685529338066402,0.23476248245096623,0.4961849581853046
+pangram_ai,language_edit,all,,theory,,33,0.0,0.0,0.0
+pangram_assisted,language_edit,all,,theory,,33,0.3355431993156544,0.21909715280794897,0.4602490858154993
+pangram_ai,language_edit,Gemini 4 Hydrogen (Low),gemini,front,,8,0.0,0.0,0.0
+pangram_assisted,language_edit,Gemini 4 Hydrogen (Low),gemini,front,,8,0.2727272727272727,0.07471601881483116,0.5427211437804377
+pangram_ai,language_edit,Gemini 4 Hydrogen (Low),gemini,general_discussion,,4,,,
+pangram_assisted,language_edit,Gemini 4 Hydrogen (Low),gemini,general_discussion,,4,,,
+pangram_ai,language_edit,Gemini 4 Hydrogen (Low),gemini,abstract,,2,,,
+pangram_assisted,language_edit,Gemini 4 Hydrogen (Low),gemini,abstract,,2,,,
+pangram_ai,language_edit,Gemini 4 Hydrogen (Low),gemini,introduction,,4,,,
+pangram_assisted,language_edit,Gemini 4 Hydrogen (Low),gemini,introduction,,4,,,
+pangram_ai,language_edit,Gemini 4 Hydrogen (Low),gemini,theory,,2,,,
+pangram_assisted,language_edit,Gemini 4 Hydrogen (Low),gemini,theory,,2,,,
+pangram_ai,language_edit,Gemini 4 Neon (Low),gemini,front,,10,0.0,0.0,0.0
+pangram_assisted,language_edit,Gemini 4 Neon (Low),gemini,front,,10,0.12373225152129817,0.0,0.32172131147540983
+pangram_ai,language_edit,Gemini 4 Neon (Low),gemini,general_discussion,,4,,,
+pangram_assisted,language_edit,Gemini 4 Neon (Low),gemini,general_discussion,,4,,,
+pangram_ai,language_edit,Gemini 4 Neon (Low),gemini,abstract,,4,,,
+pangram_assisted,language_edit,Gemini 4 Neon (Low),gemini,abstract,,4,,,
+pangram_ai,language_edit,Gemini 4 Neon (Low),gemini,introduction,,2,,,
+pangram_assisted,language_edit,Gemini 4 Neon (Low),gemini,introduction,,2,,,
+pangram_ai,language_edit,Gemini 4 Neon (Low),gemini,theory,,4,,,
+pangram_assisted,language_edit,Gemini 4 Neon (Low),gemini,theory,,4,,,
+pangram_ai,language_edit,claude-opus-4-5,claude,front,,8,0.0,0.0,0.0
+pangram_assisted,language_edit,claude-opus-4-5,claude,front,,8,0.16739446870451238,0.03007532281205169,0.3393627761157689
+pangram_ai,language_edit,claude-opus-4-5,claude,general_discussion,,4,,,
+pangram_assisted,language_edit,claude-opus-4-5,claude,general_discussion,,4,,,
+pangram_ai,language_edit,claude-opus-4-5,claude,abstract,,5,0.0,0.0,0.0
+pangram_assisted,language_edit,claude-opus-4-5,claude,abstract,,5,0.0548469387755102,0.0,0.17018469656992086
+pangram_ai,language_edit,claude-opus-4-5,claude,introduction,,1,,,
+pangram_assisted,language_edit,claude-opus-4-5,claude,introduction,,1,,,
+pangram_ai,language_edit,claude-opus-4-5,claude,theory,,2,,,
+pangram_assisted,language_edit,claude-opus-4-5,claude,theory,,2,,,
+pangram_ai,language_edit,claude-sonnet-4-6,claude,front,,8,0.0,0.0,0.0
+pangram_assisted,language_edit,claude-sonnet-4-6,claude,front,,8,0.0,0.0,0.0
+pangram_ai,language_edit,claude-sonnet-4-6,claude,general_discussion,,2,,,
+pangram_assisted,language_edit,claude-sonnet-4-6,claude,general_discussion,,2,,,
+pangram_ai,language_edit,claude-sonnet-4-6,claude,abstract,,2,,,
+pangram_assisted,language_edit,claude-sonnet-4-6,claude,abstract,,2,,,
+pangram_ai,language_edit,claude-sonnet-4-6,claude,introduction,,5,0.0,0.0,0.0
+pangram_assisted,language_edit,claude-sonnet-4-6,claude,introduction,,5,0.0,0.0,0.0
+pangram_ai,language_edit,claude-sonnet-4-6,claude,theory,,1,,,
+pangram_assisted,language_edit,claude-sonnet-4-6,claude,theory,,1,,,
+pangram_ai,language_edit,claude-sonnet-5-5,claude,front,,6,0.0,0.0,0.0
+pangram_assisted,language_edit,claude-sonnet-5-5,claude,front,,6,0.0,0.0,0.0
+pangram_ai,language_edit,claude-sonnet-5-5,claude,general_discussion,,3,,,
+pangram_assisted,language_edit,claude-sonnet-5-5,claude,general_discussion,,3,,,
+pangram_ai,language_edit,claude-sonnet-5-5,claude,abstract,,1,,,
+pangram_assisted,language_edit,claude-sonnet-5-5,claude,abstract,,1,,,
+pangram_ai,language_edit,claude-sonnet-5-5,claude,introduction,,2,,,
+pangram_assisted,language_edit,claude-sonnet-5-5,claude,introduction,,2,,,
+pangram_ai,language_edit,claude-sonnet-5-5,claude,theory,,3,,,
+pangram_assisted,language_edit,claude-sonnet-5-5,claude,theory,,3,,,
+pangram_ai,language_edit,gpt-4.1-2025-04-14,chatgpt,front,,21,0.0,0.0,0.0
+pangram_assisted,language_edit,gpt-4.1-2025-04-14,chatgpt,front,,21,0.6299263056712592,0.5167637469045449,0.7337870043357164
+pangram_ai,language_edit,gpt-4.1-2025-04-14,chatgpt,general_discussion,,6,0.0,0.0,0.0
+pangram_assisted,language_edit,gpt-4.1-2025-04-14,chatgpt,general_discussion,,6,0.7556427870461236,0.4705159705159705,0.8996609379264336
+pangram_ai,language_edit,gpt-4.1-2025-04-14,chatgpt,abstract,,5,0.0,0.0,0.0
+pangram_assisted,language_edit,gpt-4.1-2025-04-14,chatgpt,abstract,,5,0.7951388888888888,0.7144162836747665,0.8918590522478737
+pangram_ai,language_edit,gpt-4.1-2025-04-14,chatgpt,introduction,,9,0.0,0.0,0.0
+pangram_assisted,language_edit,gpt-4.1-2025-04-14,chatgpt,introduction,,9,0.5964316057774002,0.4187044368707662,0.7585612099977892
+pangram_ai,language_edit,gpt-4.1-2025-04-14,chatgpt,theory,,7,0.0,0.0,0.0
+pangram_assisted,language_edit,gpt-4.1-2025-04-14,chatgpt,theory,,7,0.5342592592592592,0.26634676079734215,0.7238676735568097
+pangram_ai,language_edit,gpt-4o-2024-08-06,chatgpt,front,,19,0.022010271460014674,0.0,0.07234799413542059
+pangram_assisted,language_edit,gpt-4o-2024-08-06,chatgpt,front,,19,0.7498165810711666,0.5841260152995195,0.8905051667634761
+pangram_ai,language_edit,gpt-4o-2024-08-06,chatgpt,general_discussion,,8,0.0,0.0,0.0
+pangram_assisted,language_edit,gpt-4o-2024-08-06,chatgpt,general_discussion,,8,0.9012048192771084,0.6855951139634613,1.0
+pangram_ai,language_edit,gpt-4o-2024-08-06,chatgpt,abstract,,8,0.0,0.0,0.0
+pangram_assisted,language_edit,gpt-4o-2024-08-06,chatgpt,abstract,,8,0.8221884498480243,0.5376701353179287,1.0
+pangram_ai,language_edit,gpt-4o-2024-08-06,chatgpt,introduction,,7,0.07237635705669482,0.0,0.22842639593908629
+pangram_assisted,language_edit,gpt-4o-2024-08-06,chatgpt,introduction,,7,0.6357056694813028,0.2944801772209915,0.9085758653330422
+pangram_ai,language_edit,gpt-4o-2024-08-06,chatgpt,theory,,4,,,
+pangram_assisted,language_edit,gpt-4o-2024-08-06,chatgpt,theory,,4,,,
+pangram_ai,language_edit,gpt-5-2025-08-07,chatgpt,front,,21,0.0,0.0,0.0
+pangram_assisted,language_edit,gpt-5-2025-08-07,chatgpt,front,,21,0.3708151382823872,0.20884965086969454,0.5491698195083012
+pangram_ai,language_edit,gpt-5-2025-08-07,chatgpt,general_discussion,,7,0.0,0.0,0.0
+pangram_assisted,language_edit,gpt-5-2025-08-07,chatgpt,general_discussion,,7,0.5917602996254682,0.20118343195266272,0.7943661971830986
+pangram_ai,language_edit,gpt-5-2025-08-07,chatgpt,abstract,,6,0.0,0.0,0.0
+pangram_assisted,language_edit,gpt-5-2025-08-07,chatgpt,abstract,,6,0.4664351851851852,0.06011560693641618,0.8368479467258602
+pangram_ai,language_edit,gpt-5-2025-08-07,chatgpt,introduction,,5,0.0,0.0,0.0
+pangram_assisted,language_edit,gpt-5-2025-08-07,chatgpt,introduction,,5,0.23909249563699825,0.0,0.4676524953789279
+pangram_ai,language_edit,gpt-5-2025-08-07,chatgpt,theory,,10,0.0,0.0,0.0
+pangram_assisted,language_edit,gpt-5-2025-08-07,chatgpt,theory,,10,0.36536994660564454,0.18765453296703297,0.5790383005456949
+pangram_ai,original,all,,front,,185,0.0,0.0,0.0
+pangram_assisted,original,all,,front,,185,0.0,0.0,0.0
+pangram_ai,original,all,,general_discussion,,68,0.0,0.0,0.0
+pangram_assisted,original,all,,general_discussion,,68,0.0,0.0,0.0
+pangram_ai,original,all,,abstract,,62,0.0,0.0,0.0
+pangram_assisted,original,all,,abstract,,62,0.0,0.0,0.0
+pangram_ai,original,all,,introduction,,65,0.0,0.0,0.0
+pangram_assisted,original,all,,introduction,,65,0.0,0.0,0.0
+pangram_ai,original,all,,theory,,58,0.0,0.0,0.0
+pangram_assisted,original,all,,theory,,58,0.0,0.0,0.0
+pangram_ai,original,Gemini 4 Hydrogen (Low),gemini,front,,31,0.0,0.0,0.0
+pangram_assisted,original,Gemini 4 Hydrogen (Low),gemini,front,,31,0.0,0.0,0.0
+pangram_ai,original,Gemini 4 Hydrogen (Low),gemini,general_discussion,,12,0.0,0.0,0.0
+pangram_assisted,original,Gemini 4 Hydrogen (Low),gemini,general_discussion,,12,0.0,0.0,0.0
+pangram_ai,original,Gemini 4 Hydrogen (Low),gemini,abstract,,11,0.0,0.0,0.0
+pangram_assisted,original,Gemini 4 Hydrogen (Low),gemini,abstract,,11,0.0,0.0,0.0
+pangram_ai,original,Gemini 4 Hydrogen (Low),gemini,introduction,,11,0.0,0.0,0.0
+pangram_assisted,original,Gemini 4 Hydrogen (Low),gemini,introduction,,11,0.0,0.0,0.0
+pangram_ai,original,Gemini 4 Hydrogen (Low),gemini,theory,,9,0.0,0.0,0.0
+pangram_assisted,original,Gemini 4 Hydrogen (Low),gemini,theory,,9,0.0,0.0,0.0
+pangram_ai,original,Gemini 4 Neon (Low),gemini,front,,30,0.0,0.0,0.0
+pangram_assisted,original,Gemini 4 Neon (Low),gemini,front,,30,0.0,0.0,0.0
+pangram_ai,original,Gemini 4 Neon (Low),gemini,general_discussion,,12,0.0,0.0,0.0
+pangram_assisted,original,Gemini 4 Neon (Low),gemini,general_discussion,,12,0.0,0.0,0.0
+pangram_ai,original,Gemini 4 Neon (Low),gemini,abstract,,10,0.0,0.0,0.0
+pangram_assisted,original,Gemini 4 Neon (Low),gemini,abstract,,10,0.0,0.0,0.0
+pangram_ai,original,Gemini 4 Neon (Low),gemini,introduction,,11,0.0,0.0,0.0
+pangram_assisted,original,Gemini 4 Neon (Low),gemini,introduction,,11,0.0,0.0,0.0
+pangram_ai,original,Gemini 4 Neon (Low),gemini,theory,,9,0.0,0.0,0.0
+pangram_assisted,original,Gemini 4 Neon (Low),gemini,theory,,9,0.0,0.0,0.0
+pangram_ai,original,claude-opus-4-5,claude,front,,20,0.0,0.0,0.0
+pangram_assisted,original,claude-opus-4-5,claude,front,,20,0.0,0.0,0.0
+pangram_ai,original,claude-opus-4-5,claude,general_discussion,,7,0.0,0.0,0.0
+pangram_assisted,original,claude-opus-4-5,claude,general_discussion,,7,0.0,0.0,0.0
+pangram_ai,original,claude-opus-4-5,claude,abstract,,6,0.0,0.0,0.0
+pangram_assisted,original,claude-opus-4-5,claude,abstract,,6,0.0,0.0,0.0
+pangram_ai,original,claude-opus-4-5,claude,introduction,,7,0.0,0.0,0.0
+pangram_assisted,original,claude-opus-4-5,claude,introduction,,7,0.0,0.0,0.0
+pangram_ai,original,claude-opus-4-5,claude,theory,,7,0.0,0.0,0.0
+pangram_assisted,original,claude-opus-4-5,claude,theory,,7,0.0,0.0,0.0
+pangram_ai,original,claude-sonnet-4-6,claude,front,,22,0.0,0.0,0.0
+pangram_assisted,original,claude-sonnet-4-6,claude,front,,22,0.0,0.0,0.0
+pangram_ai,original,claude-sonnet-4-6,claude,general_discussion,,8,0.0,0.0,0.0
+pangram_assisted,original,claude-sonnet-4-6,claude,general_discussion,,8,0.0,0.0,0.0
+pangram_ai,original,claude-sonnet-4-6,claude,abstract,,8,0.0,0.0,0.0
+pangram_assisted,original,claude-sonnet-4-6,claude,abstract,,8,0.0,0.0,0.0
+pangram_ai,original,claude-sonnet-4-6,claude,introduction,,7,0.0,0.0,0.0
+pangram_assisted,original,claude-sonnet-4-6,claude,introduction,,7,0.0,0.0,0.0
+pangram_ai,original,claude-sonnet-4-6,claude,theory,,7,0.0,0.0,0.0
+pangram_assisted,original,claude-sonnet-4-6,claude,theory,,7,0.0,0.0,0.0
+pangram_ai,original,claude-sonnet-5-5,claude,front,,20,0.0,0.0,0.0
+pangram_assisted,original,claude-sonnet-5-5,claude,front,,20,0.0,0.0,0.0
+pangram_ai,original,claude-sonnet-5-5,claude,general_discussion,,7,0.0,0.0,0.0
+pangram_assisted,original,claude-sonnet-5-5,claude,general_discussion,,7,0.0,0.0,0.0
+pangram_ai,original,claude-sonnet-5-5,claude,abstract,,7,0.0,0.0,0.0
+pangram_assisted,original,claude-sonnet-5-5,claude,abstract,,7,0.0,0.0,0.0
+pangram_ai,original,claude-sonnet-5-5,claude,introduction,,8,0.0,0.0,0.0
+pangram_assisted,original,claude-sonnet-5-5,claude,introduction,,8,0.0,0.0,0.0
+pangram_ai,original,claude-sonnet-5-5,claude,theory,,5,0.0,0.0,0.0
+pangram_assisted,original,claude-sonnet-5-5,claude,theory,,5,0.0,0.0,0.0
+pangram_ai,original,gpt-4.1-2025-04-14,chatgpt,front,,21,0.0,0.0,0.0
+pangram_assisted,original,gpt-4.1-2025-04-14,chatgpt,front,,21,0.0,0.0,0.0
+pangram_ai,original,gpt-4.1-2025-04-14,chatgpt,general_discussion,,6,0.0,0.0,0.0
+pangram_assisted,original,gpt-4.1-2025-04-14,chatgpt,general_discussion,,6,0.0,0.0,0.0
+pangram_ai,original,gpt-4.1-2025-04-14,chatgpt,abstract,,5,0.0,0.0,0.0
+pangram_assisted,original,gpt-4.1-2025-04-14,chatgpt,abstract,,5,0.0,0.0,0.0
+pangram_ai,original,gpt-4.1-2025-04-14,chatgpt,introduction,,9,0.0,0.0,0.0
+pangram_assisted,original,gpt-4.1-2025-04-14,chatgpt,introduction,,9,0.0,0.0,0.0
+pangram_ai,original,gpt-4.1-2025-04-14,chatgpt,theory,,7,0.0,0.0,0.0
+pangram_assisted,original,gpt-4.1-2025-04-14,chatgpt,theory,,7,0.0,0.0,0.0
+pangram_ai,original,gpt-4o-2024-08-06,chatgpt,front,,19,0.0,0.0,0.0
+pangram_assisted,original,gpt-4o-2024-08-06,chatgpt,front,,19,0.0,0.0,0.0
+pangram_ai,original,gpt-4o-2024-08-06,chatgpt,general_discussion,,8,0.0,0.0,0.0
+pangram_assisted,original,gpt-4o-2024-08-06,chatgpt,general_discussion,,8,0.0,0.0,0.0
+pangram_ai,original,gpt-4o-2024-08-06,chatgpt,abstract,,8,0.0,0.0,0.0
+pangram_assisted,original,gpt-4o-2024-08-06,chatgpt,abstract,,8,0.0,0.0,0.0
+pangram_ai,original,gpt-4o-2024-08-06,chatgpt,introduction,,7,0.0,0.0,0.0
+pangram_assisted,original,gpt-4o-2024-08-06,chatgpt,introduction,,7,0.0,0.0,0.0
+pangram_ai,original,gpt-4o-2024-08-06,chatgpt,theory,,4,,,
+pangram_assisted,original,gpt-4o-2024-08-06,chatgpt,theory,,4,,,
+pangram_ai,original,gpt-5-2025-08-07,chatgpt,front,,22,0.0,0.0,0.0
+pangram_assisted,original,gpt-5-2025-08-07,chatgpt,front,,22,0.0,0.0,0.0
+pangram_ai,original,gpt-5-2025-08-07,chatgpt,general_discussion,,8,0.0,0.0,0.0
+pangram_assisted,original,gpt-5-2025-08-07,chatgpt,general_discussion,,8,0.0,0.0,0.0
+pangram_ai,original,gpt-5-2025-08-07,chatgpt,abstract,,7,0.0,0.0,0.0
+pangram_assisted,original,gpt-5-2025-08-07,chatgpt,abstract,,7,0.0,0.0,0.0
+pangram_ai,original,gpt-5-2025-08-07,chatgpt,introduction,,5,0.0,0.0,0.0
+pangram_assisted,original,gpt-5-2025-08-07,chatgpt,introduction,,5,0.0,0.0,0.0
+pangram_ai,original,gpt-5-2025-08-07,chatgpt,theory,,10,0.0,0.0,0.0
+pangram_assisted,original,gpt-5-2025-08-07,chatgpt,theory,,10,0.0,0.0,0.0
+pangram_ai,outline,all,,front,,95,0.8130126475101868,0.726144481461772,0.8855427699120436
+pangram_assisted,outline,all,,front,,95,0.16539662380272002,0.10146796900187563,0.24127537229465695
+pangram_ai,outline,all,,general_discussion,,33,0.7198961376176566,0.594294001630338,0.8224295136700783
+pangram_assisted,outline,all,,general_discussion,,33,0.2629016553067186,0.16227360956488682,0.381393049703915
+pangram_ai,outline,all,,abstract,,31,0.6947695035460993,0.5471868350429386,0.8086267356877838
+pangram_assisted,outline,all,,abstract,,31,0.300709219858156,0.18834088268109717,0.44175151739484436
+pangram_ai,outline,all,,introduction,,34,0.8634630602114955,0.77983029941199,0.9263704053510992
+pangram_assisted,outline,all,,introduction,,34,0.10251061074742825,0.05589555690111227,0.1638117216371946
+pangram_ai,outline,all,,theory,,30,0.8631570601760089,0.7601857891518894,0.9422966415353893
+pangram_assisted,outline,all,,theory,,30,0.11369222231031476,0.045170595325740505,0.1999039605754401
+pangram_ai,outline,Gemini 4 Hydrogen (Low),gemini,front,,8,0.3109110169491525,0.11482775836245632,0.48227962266556185
+pangram_assisted,outline,Gemini 4 Hydrogen (Low),gemini,front,,8,0.513771186440678,0.38943047716777834,0.6678334054060457
+pangram_ai,outline,Gemini 4 Hydrogen (Low),gemini,general_discussion,,4,,,
+pangram_assisted,outline,Gemini 4 Hydrogen (Low),gemini,general_discussion,,4,,,
+pangram_ai,outline,Gemini 4 Hydrogen (Low),gemini,abstract,,2,,,
+pangram_assisted,outline,Gemini 4 Hydrogen (Low),gemini,abstract,,2,,,
+pangram_ai,outline,Gemini 4 Hydrogen (Low),gemini,introduction,,4,,,
+pangram_assisted,outline,Gemini 4 Hydrogen (Low),gemini,introduction,,4,,,
+pangram_ai,outline,Gemini 4 Hydrogen (Low),gemini,theory,,2,,,
+pangram_assisted,outline,Gemini 4 Hydrogen (Low),gemini,theory,,2,,,
+pangram_ai,outline,Gemini 4 Neon (Low),gemini,front,,10,0.07438841737393909,0.026648066783831286,0.1372245933403024
+pangram_assisted,outline,Gemini 4 Neon (Low),gemini,front,,10,0.8766849725411883,0.7493781094527363,0.9570815450643777
+pangram_ai,outline,Gemini 4 Neon (Low),gemini,general_discussion,,4,,,
+pangram_assisted,outline,Gemini 4 Neon (Low),gemini,general_discussion,,4,,,
+pangram_ai,outline,Gemini 4 Neon (Low),gemini,abstract,,4,,,
+pangram_assisted,outline,Gemini 4 Neon (Low),gemini,abstract,,4,,,
+pangram_ai,outline,Gemini 4 Neon (Low),gemini,introduction,,2,,,
+pangram_assisted,outline,Gemini 4 Neon (Low),gemini,introduction,,2,,,
+pangram_ai,outline,Gemini 4 Neon (Low),gemini,theory,,4,,,
+pangram_assisted,outline,Gemini 4 Neon (Low),gemini,theory,,4,,,
+pangram_ai,outline,claude-opus-4-5,claude,front,,8,0.6159643713600548,0.26372125016559494,0.8809100926063487
+pangram_assisted,outline,claude-opus-4-5,claude,front,,8,0.35868448098663924,0.12165342711282343,0.6776707752733588
+pangram_ai,outline,claude-opus-4-5,claude,general_discussion,,4,,,
+pangram_assisted,outline,claude-opus-4-5,claude,general_discussion,,4,,,
+pangram_ai,outline,claude-opus-4-5,claude,abstract,,5,0.4316392269148175,0.11365430149960537,0.7413793103448276
+pangram_assisted,outline,claude-opus-4-5,claude,abstract,,5,0.5683607730851825,0.22610868207370394,0.8977635782747604
+pangram_ai,outline,claude-opus-4-5,claude,introduction,,1,,,
+pangram_assisted,outline,claude-opus-4-5,claude,introduction,,1,,,
+pangram_ai,outline,claude-opus-4-5,claude,theory,,2,,,
+pangram_assisted,outline,claude-opus-4-5,claude,theory,,2,,,
+pangram_ai,outline,claude-sonnet-4-6,claude,front,,8,0.7380580705588511,0.48713574747118327,0.9351827843374032
+pangram_assisted,outline,claude-sonnet-4-6,claude,front,,8,0.25132688104901657,0.0530946290652651,0.4947797078582076
+pangram_ai,outline,claude-sonnet-4-6,claude,general_discussion,,2,,,
+pangram_assisted,outline,claude-sonnet-4-6,claude,general_discussion,,2,,,
+pangram_ai,outline,claude-sonnet-4-6,claude,abstract,,2,,,
+pangram_assisted,outline,claude-sonnet-4-6,claude,abstract,,2,,,
+pangram_ai,outline,claude-sonnet-4-6,claude,introduction,,5,0.8547904191616766,0.5593433664032286,1.0
+pangram_assisted,outline,claude-sonnet-4-6,claude,introduction,,5,0.1282435129740519,0.0,0.40319488817891375
+pangram_ai,outline,claude-sonnet-4-6,claude,theory,,1,,,
+pangram_assisted,outline,claude-sonnet-4-6,claude,theory,,1,,,
+pangram_ai,outline,claude-sonnet-5-5,claude,front,,6,0.6778102799832846,0.46991869918699186,0.8508910476056203
+pangram_assisted,outline,claude-sonnet-5-5,claude,front,,6,0.21688257417467613,0.014510182621944678,0.43322183507023104
+pangram_ai,outline,claude-sonnet-5-5,claude,general_discussion,,3,,,
+pangram_assisted,outline,claude-sonnet-5-5,claude,general_discussion,,3,,,
+pangram_ai,outline,claude-sonnet-5-5,claude,abstract,,1,,,
+pangram_assisted,outline,claude-sonnet-5-5,claude,abstract,,1,,,
+pangram_ai,outline,claude-sonnet-5-5,claude,introduction,,2,,,
+pangram_assisted,outline,claude-sonnet-5-5,claude,introduction,,2,,,
+pangram_ai,outline,claude-sonnet-5-5,claude,theory,,3,,,
+pangram_assisted,outline,claude-sonnet-5-5,claude,theory,,3,,,
+pangram_ai,outline,gpt-4.1-2025-04-14,chatgpt,front,,20,0.874584050487665,0.7804113407543463,0.9444710790173453
+pangram_assisted,outline,gpt-4.1-2025-04-14,chatgpt,front,,20,0.12231784279977051,0.052511908042357204,0.21175025447406304
+pangram_ai,outline,gpt-4.1-2025-04-14,chatgpt,general_discussion,,6,0.7859635517642497,0.5346938590559003,0.9679430097951914
+pangram_assisted,outline,gpt-4.1-2025-04-14,chatgpt,general_discussion,,6,0.2140364482357503,0.02837997635001971,0.4637540207783448
+pangram_ai,outline,gpt-4.1-2025-04-14,chatgpt,abstract,,5,0.7543716958113054,0.4161369193154034,0.9371405094494659
+pangram_assisted,outline,gpt-4.1-2025-04-14,chatgpt,abstract,,5,0.24562830418869458,0.0628594905505341,0.5838630806845966
+pangram_ai,outline,gpt-4.1-2025-04-14,chatgpt,introduction,,9,0.9107447413303013,0.8401030988038791,0.9656039346496796
+pangram_assisted,outline,gpt-4.1-2025-04-14,chatgpt,introduction,,9,0.08925525866969869,0.03359313705894894,0.16432455522824668
+pangram_ai,outline,gpt-4.1-2025-04-14,chatgpt,theory,,6,0.9360847333820307,0.8521151795236402,1.0
+pangram_assisted,outline,gpt-4.1-2025-04-14,chatgpt,theory,,6,0.05405405405405406,0.0,0.13685846598688564
+pangram_ai,outline,gpt-4o-2024-08-06,chatgpt,front,,18,1.0,1.0,1.0
+pangram_assisted,outline,gpt-4o-2024-08-06,chatgpt,front,,18,0.0,0.0,0.0
+pangram_ai,outline,gpt-4o-2024-08-06,chatgpt,general_discussion,,7,1.0,1.0,1.0
+pangram_assisted,outline,gpt-4o-2024-08-06,chatgpt,general_discussion,,7,0.0,0.0,0.0
+pangram_ai,outline,gpt-4o-2024-08-06,chatgpt,abstract,,8,1.0,1.0,1.0
+pangram_assisted,outline,gpt-4o-2024-08-06,chatgpt,abstract,,8,0.0,0.0,0.0
+pangram_ai,outline,gpt-4o-2024-08-06,chatgpt,introduction,,6,1.0,1.0,1.0
+pangram_assisted,outline,gpt-4o-2024-08-06,chatgpt,introduction,,6,0.0,0.0,0.0
+pangram_ai,outline,gpt-4o-2024-08-06,chatgpt,theory,,4,,,
+pangram_assisted,outline,gpt-4o-2024-08-06,chatgpt,theory,,4,,,
+pangram_ai,outline,gpt-5-2025-08-07,chatgpt,front,,17,0.9896616541353384,0.9654160710539257,1.0
+pangram_assisted,outline,gpt-5-2025-08-07,chatgpt,front,,17,0.010338345864661654,0.0,0.035036520539192026
+pangram_ai,outline,gpt-5-2025-08-07,chatgpt,general_discussion,,3,,,
+pangram_assisted,outline,gpt-5-2025-08-07,chatgpt,general_discussion,,3,,,
+pangram_ai,outline,gpt-5-2025-08-07,chatgpt,abstract,,4,,,
+pangram_assisted,outline,gpt-5-2025-08-07,chatgpt,abstract,,4,,,
+pangram_ai,outline,gpt-5-2025-08-07,chatgpt,introduction,,5,0.969539633091035,0.891358024691358,1.0
+pangram_assisted,outline,gpt-5-2025-08-07,chatgpt,introduction,,5,0.03046036690896504,0.0,0.10369206598586017
+pangram_ai,outline,gpt-5-2025-08-07,chatgpt,theory,,8,1.0,1.0,1.0
+pangram_assisted,outline,gpt-5-2025-08-07,chatgpt,theory,,8,0.0,0.0,0.0
+pangram_ai,proofread,all,,front,,101,0.0,0.0,0.0
+pangram_assisted,proofread,all,,front,,101,0.0,0.0,0.0
+pangram_ai,proofread,all,,general_discussion,,38,0.0,0.0,0.0
+pangram_assisted,proofread,all,,general_discussion,,38,0.0,0.0,0.0
+pangram_ai,proofread,all,,abstract,,33,0.0,0.0,0.0
+pangram_assisted,proofread,all,,abstract,,33,0.0,0.0,0.0
+pangram_ai,proofread,all,,introduction,,35,0.0,0.0,0.0
+pangram_assisted,proofread,all,,introduction,,35,0.0,0.0,0.0
+pangram_ai,proofread,all,,theory,,33,0.0,0.0,0.0
+pangram_assisted,proofread,all,,theory,,33,0.0,0.0,0.0
+pangram_ai,proofread,Gemini 4 Hydrogen (Low),gemini,front,,8,0.0,0.0,0.0
+pangram_assisted,proofread,Gemini 4 Hydrogen (Low),gemini,front,,8,0.0,0.0,0.0
+pangram_ai,proofread,Gemini 4 Hydrogen (Low),gemini,general_discussion,,4,,,
+pangram_assisted,proofread,Gemini 4 Hydrogen (Low),gemini,general_discussion,,4,,,
+pangram_ai,proofread,Gemini 4 Hydrogen (Low),gemini,abstract,,2,,,
+pangram_assisted,proofread,Gemini 4 Hydrogen (Low),gemini,abstract,,2,,,
+pangram_ai,proofread,Gemini 4 Hydrogen (Low),gemini,introduction,,4,,,
+pangram_assisted,proofread,Gemini 4 Hydrogen (Low),gemini,introduction,,4,,,
+pangram_ai,proofread,Gemini 4 Hydrogen (Low),gemini,theory,,2,,,
+pangram_assisted,proofread,Gemini 4 Hydrogen (Low),gemini,theory,,2,,,
+pangram_ai,proofread,Gemini 4 Neon (Low),gemini,front,,10,0.0,0.0,0.0
+pangram_assisted,proofread,Gemini 4 Neon (Low),gemini,front,,10,0.0,0.0,0.0
+pangram_ai,proofread,Gemini 4 Neon (Low),gemini,general_discussion,,4,,,
+pangram_assisted,proofread,Gemini 4 Neon (Low),gemini,general_discussion,,4,,,
+pangram_ai,proofread,Gemini 4 Neon (Low),gemini,abstract,,4,,,
+pangram_assisted,proofread,Gemini 4 Neon (Low),gemini,abstract,,4,,,
+pangram_ai,proofread,Gemini 4 Neon (Low),gemini,introduction,,2,,,
+pangram_assisted,proofread,Gemini 4 Neon (Low),gemini,introduction,,2,,,
+pangram_ai,proofread,Gemini 4 Neon (Low),gemini,theory,,4,,,
+pangram_assisted,proofread,Gemini 4 Neon (Low),gemini,theory,,4,,,
+pangram_ai,proofread,claude-opus-4-5,claude,front,,8,0.0,0.0,0.0
+pangram_assisted,proofread,claude-opus-4-5,claude,front,,8,0.0,0.0,0.0
+pangram_ai,proofread,claude-opus-4-5,claude,general_discussion,,4,,,
+pangram_assisted,proofread,claude-opus-4-5,claude,general_discussion,,4,,,
+pangram_ai,proofread,claude-opus-4-5,claude,abstract,,5,0.0,0.0,0.0
+pangram_assisted,proofread,claude-opus-4-5,claude,abstract,,5,0.0,0.0,0.0
+pangram_ai,proofread,claude-opus-4-5,claude,introduction,,1,,,
+pangram_assisted,proofread,claude-opus-4-5,claude,introduction,,1,,,
+pangram_ai,proofread,claude-opus-4-5,claude,theory,,2,,,
+pangram_assisted,proofread,claude-opus-4-5,claude,theory,,2,,,
+pangram_ai,proofread,claude-sonnet-4-6,claude,front,,8,0.0,0.0,0.0
+pangram_assisted,proofread,claude-sonnet-4-6,claude,front,,8,0.0,0.0,0.0
+pangram_ai,proofread,claude-sonnet-4-6,claude,general_discussion,,2,,,
+pangram_assisted,proofread,claude-sonnet-4-6,claude,general_discussion,,2,,,
+pangram_ai,proofread,claude-sonnet-4-6,claude,abstract,,2,,,
+pangram_assisted,proofread,claude-sonnet-4-6,claude,abstract,,2,,,
+pangram_ai,proofread,claude-sonnet-4-6,claude,introduction,,5,0.0,0.0,0.0
+pangram_assisted,proofread,claude-sonnet-4-6,claude,introduction,,5,0.0,0.0,0.0
+pangram_ai,proofread,claude-sonnet-4-6,claude,theory,,1,,,
+pangram_assisted,proofread,claude-sonnet-4-6,claude,theory,,1,,,
+pangram_ai,proofread,claude-sonnet-5-5,claude,front,,6,0.0,0.0,0.0
+pangram_assisted,proofread,claude-sonnet-5-5,claude,front,,6,0.0,0.0,0.0
+pangram_ai,proofread,claude-sonnet-5-5,claude,general_discussion,,3,,,
+pangram_assisted,proofread,claude-sonnet-5-5,claude,general_discussion,,3,,,
+pangram_ai,proofread,claude-sonnet-5-5,claude,abstract,,1,,,
+pangram_assisted,proofread,claude-sonnet-5-5,claude,abstract,,1,,,
+pangram_ai,proofread,claude-sonnet-5-5,claude,introduction,,2,,,
+pangram_assisted,proofread,claude-sonnet-5-5,claude,introduction,,2,,,
+pangram_ai,proofread,claude-sonnet-5-5,claude,theory,,3,,,
+pangram_assisted,proofread,claude-sonnet-5-5,claude,theory,,3,,,
+pangram_ai,proofread,gpt-4.1-2025-04-14,chatgpt,front,,21,0.0,0.0,0.0
+pangram_assisted,proofread,gpt-4.1-2025-04-14,chatgpt,front,,21,0.0,0.0,0.0
+pangram_ai,proofread,gpt-4.1-2025-04-14,chatgpt,general_discussion,,6,0.0,0.0,0.0
+pangram_assisted,proofread,gpt-4.1-2025-04-14,chatgpt,general_discussion,,6,0.0,0.0,0.0
+pangram_ai,proofread,gpt-4.1-2025-04-14,chatgpt,abstract,,5,0.0,0.0,0.0
+pangram_assisted,proofread,gpt-4.1-2025-04-14,chatgpt,abstract,,5,0.0,0.0,0.0
+pangram_ai,proofread,gpt-4.1-2025-04-14,chatgpt,introduction,,9,0.0,0.0,0.0
+pangram_assisted,proofread,gpt-4.1-2025-04-14,chatgpt,introduction,,9,0.0,0.0,0.0
+pangram_ai,proofread,gpt-4.1-2025-04-14,chatgpt,theory,,7,0.0,0.0,0.0
+pangram_assisted,proofread,gpt-4.1-2025-04-14,chatgpt,theory,,7,0.0,0.0,0.0
+pangram_ai,proofread,gpt-4o-2024-08-06,chatgpt,front,,19,0.0,0.0,0.0
+pangram_assisted,proofread,gpt-4o-2024-08-06,chatgpt,front,,19,0.0,0.0,0.0
+pangram_ai,proofread,gpt-4o-2024-08-06,chatgpt,general_discussion,,8,0.0,0.0,0.0
+pangram_assisted,proofread,gpt-4o-2024-08-06,chatgpt,general_discussion,,8,0.0,0.0,0.0
+pangram_ai,proofread,gpt-4o-2024-08-06,chatgpt,abstract,,8,0.0,0.0,0.0
+pangram_assisted,proofread,gpt-4o-2024-08-06,chatgpt,abstract,,8,0.0,0.0,0.0
+pangram_ai,proofread,gpt-4o-2024-08-06,chatgpt,introduction,,7,0.0,0.0,0.0
+pangram_assisted,proofread,gpt-4o-2024-08-06,chatgpt,introduction,,7,0.0,0.0,0.0
+pangram_ai,proofread,gpt-4o-2024-08-06,chatgpt,theory,,4,,,
+pangram_assisted,proofread,gpt-4o-2024-08-06,chatgpt,theory,,4,,,
+pangram_ai,proofread,gpt-5-2025-08-07,chatgpt,front,,21,0.0,0.0,0.0
+pangram_assisted,proofread,gpt-5-2025-08-07,chatgpt,front,,21,0.0,0.0,0.0
+pangram_ai,proofread,gpt-5-2025-08-07,chatgpt,general_discussion,,7,0.0,0.0,0.0
+pangram_assisted,proofread,gpt-5-2025-08-07,chatgpt,general_discussion,,7,0.0,0.0,0.0
+pangram_ai,proofread,gpt-5-2025-08-07,chatgpt,abstract,,6,0.0,0.0,0.0
+pangram_assisted,proofread,gpt-5-2025-08-07,chatgpt,abstract,,6,0.0,0.0,0.0
+pangram_ai,proofread,gpt-5-2025-08-07,chatgpt,introduction,,5,0.0,0.0,0.0
+pangram_assisted,proofread,gpt-5-2025-08-07,chatgpt,introduction,,5,0.0,0.0,0.0
+pangram_ai,proofread,gpt-5-2025-08-07,chatgpt,theory,,10,0.0,0.0,0.0
+pangram_assisted,proofread,gpt-5-2025-08-07,chatgpt,theory,,10,0.0,0.0,0.0
+pangram_ai,rewrite,all,,front,,100,0.08157280507510922,0.03834709687337566,0.1357728928470713
+pangram_assisted,rewrite,all,,front,,100,0.879047220061045,0.8304547317206854,0.9286709428107351
+pangram_ai,rewrite,all,,general_discussion,,36,0.06157112526539278,0.015440501888828928,0.11682349750718385
+pangram_assisted,rewrite,all,,general_discussion,,36,0.8642958244869073,0.7675697038387466,0.9379276435253123
+pangram_ai,rewrite,all,,abstract,,33,0.043685464654487687,0.0,0.10659818611255012
+pangram_assisted,rewrite,all,,abstract,,33,0.9370929308975378,0.8707567875771522,0.9897961340530045
+pangram_ai,rewrite,all,,introduction,,34,0.17846917350639435,0.07767317776476851,0.296401596182054
+pangram_assisted,rewrite,all,,introduction,,34,0.7667493796526055,0.6297560581248646,0.8817889086994799
+pangram_ai,rewrite,all,,theory,,33,0.029565217391304348,0.0,0.06775501675934871
+pangram_assisted,rewrite,all,,theory,,33,0.9221256038647343,0.87023542406085,0.9669863404992194
+pangram_ai,rewrite,Gemini 4 Hydrogen (Low),gemini,front,,8,0.025412087912087912,0.0,0.09113300492610837
+pangram_assisted,rewrite,Gemini 4 Hydrogen (Low),gemini,front,,8,0.8853021978021978,0.7954110898661568,0.971907732711749
+pangram_ai,rewrite,Gemini 4 Hydrogen (Low),gemini,general_discussion,,4,,,
+pangram_assisted,rewrite,Gemini 4 Hydrogen (Low),gemini,general_discussion,,4,,,
+pangram_ai,rewrite,Gemini 4 Hydrogen (Low),gemini,abstract,,2,,,
+pangram_assisted,rewrite,Gemini 4 Hydrogen (Low),gemini,abstract,,2,,,
+pangram_ai,rewrite,Gemini 4 Hydrogen (Low),gemini,introduction,,4,,,
+pangram_assisted,rewrite,Gemini 4 Hydrogen (Low),gemini,introduction,,4,,,
+pangram_ai,rewrite,Gemini 4 Hydrogen (Low),gemini,theory,,2,,,
+pangram_assisted,rewrite,Gemini 4 Hydrogen (Low),gemini,theory,,2,,,
+pangram_ai,rewrite,Gemini 4 Neon (Low),gemini,front,,10,0.05911949685534591,0.0,0.14188120567375884
+pangram_assisted,rewrite,Gemini 4 Neon (Low),gemini,front,,10,0.8830188679245283,0.7649186256781193,0.9651615731621122
+pangram_ai,rewrite,Gemini 4 Neon (Low),gemini,general_discussion,,3,,,
+pangram_assisted,rewrite,Gemini 4 Neon (Low),gemini,general_discussion,,3,,,
+pangram_ai,rewrite,Gemini 4 Neon (Low),gemini,abstract,,4,,,
+pangram_assisted,rewrite,Gemini 4 Neon (Low),gemini,abstract,,4,,,
+pangram_ai,rewrite,Gemini 4 Neon (Low),gemini,introduction,,2,,,
+pangram_assisted,rewrite,Gemini 4 Neon (Low),gemini,introduction,,2,,,
+pangram_ai,rewrite,Gemini 4 Neon (Low),gemini,theory,,4,,,
+pangram_assisted,rewrite,Gemini 4 Neon (Low),gemini,theory,,4,,,
+pangram_ai,rewrite,claude-opus-4-5,claude,front,,8,0.2678250449370881,0.0,0.546999907385212
+pangram_assisted,rewrite,claude-opus-4-5,claude,front,,8,0.7130017974835231,0.42818386633029465,0.9449382404223768
+pangram_ai,rewrite,claude-opus-4-5,claude,general_discussion,,4,,,
+pangram_assisted,rewrite,claude-opus-4-5,claude,general_discussion,,4,,,
+pangram_ai,rewrite,claude-opus-4-5,claude,abstract,,5,0.22535211267605634,0.0,0.4860834990059642
+pangram_assisted,rewrite,claude-opus-4-5,claude,abstract,,5,0.7746478873239436,0.45164506480558325,1.0
+pangram_ai,rewrite,claude-opus-4-5,claude,introduction,,1,,,
+pangram_assisted,rewrite,claude-opus-4-5,claude,introduction,,1,,,
+pangram_ai,rewrite,claude-opus-4-5,claude,theory,,2,,,
+pangram_assisted,rewrite,claude-opus-4-5,claude,theory,,2,,,
+pangram_ai,rewrite,claude-sonnet-4-6,claude,front,,8,0.17459361830222758,0.0,0.4566474857216472
+pangram_assisted,rewrite,claude-sonnet-4-6,claude,front,,8,0.8254063816977725,0.5597137309939035,1.0
+pangram_ai,rewrite,claude-sonnet-4-6,claude,general_discussion,,2,,,
+pangram_assisted,rewrite,claude-sonnet-4-6,claude,general_discussion,,2,,,
+pangram_ai,rewrite,claude-sonnet-4-6,claude,abstract,,2,,,
+pangram_assisted,rewrite,claude-sonnet-4-6,claude,abstract,,2,,,
+pangram_ai,rewrite,claude-sonnet-4-6,claude,introduction,,5,0.3108252947481243,0.0,0.6320346320346321
+pangram_assisted,rewrite,claude-sonnet-4-6,claude,introduction,,5,0.6891747052518756,0.31133991945353,1.0
+pangram_ai,rewrite,claude-sonnet-4-6,claude,theory,,1,,,
+pangram_assisted,rewrite,claude-sonnet-4-6,claude,theory,,1,,,
+pangram_ai,rewrite,claude-sonnet-5-5,claude,front,,6,0.12151394422310757,0.0,0.24796747967479674
+pangram_assisted,rewrite,claude-sonnet-5-5,claude,front,,6,0.7818725099601593,0.6684793977446277,0.9532237673830595
+pangram_ai,rewrite,claude-sonnet-5-5,claude,general_discussion,,3,,,
+pangram_assisted,rewrite,claude-sonnet-5-5,claude,general_discussion,,3,,,
+pangram_ai,rewrite,claude-sonnet-5-5,claude,abstract,,1,,,
+pangram_assisted,rewrite,claude-sonnet-5-5,claude,abstract,,1,,,
+pangram_ai,rewrite,claude-sonnet-5-5,claude,introduction,,2,,,
+pangram_assisted,rewrite,claude-sonnet-5-5,claude,introduction,,2,,,
+pangram_ai,rewrite,claude-sonnet-5-5,claude,theory,,3,,,
+pangram_assisted,rewrite,claude-sonnet-5-5,claude,theory,,3,,,
+pangram_ai,rewrite,gpt-4.1-2025-04-14,chatgpt,front,,21,0.04030226700251889,0.0,0.0869139395753289
+pangram_assisted,rewrite,gpt-4.1-2025-04-14,chatgpt,front,,21,0.9350685698292751,0.8608675865992088,0.9920249670904998
+pangram_ai,rewrite,gpt-4.1-2025-04-14,chatgpt,general_discussion,,6,0.01813236627379873,0.0,0.06475877849535944
+pangram_assisted,rewrite,gpt-4.1-2025-04-14,chatgpt,general_discussion,,6,0.9410698096101541,0.7852304387781895,1.0
+pangram_ai,rewrite,gpt-4.1-2025-04-14,chatgpt,abstract,,5,0.0,0.0,0.0
+pangram_assisted,rewrite,gpt-4.1-2025-04-14,chatgpt,abstract,,5,0.9837008628954937,0.946259220231823,1.0
+pangram_ai,rewrite,gpt-4.1-2025-04-14,chatgpt,introduction,,9,0.08266276517922458,0.0,0.17548568344866988
+pangram_assisted,rewrite,gpt-4.1-2025-04-14,chatgpt,introduction,,9,0.8719824433065106,0.6956809892169856,1.0
+pangram_ai,rewrite,gpt-4.1-2025-04-14,chatgpt,theory,,7,0.026655202063628546,0.0,0.07003012048192771
+pangram_assisted,rewrite,gpt-4.1-2025-04-14,chatgpt,theory,,7,0.9656061908856406,0.9244818164232518,1.0
+pangram_ai,rewrite,gpt-4o-2024-08-06,chatgpt,front,,18,0.03713798977853492,0.0,0.12476511554293945
+pangram_assisted,rewrite,gpt-4o-2024-08-06,chatgpt,front,,18,0.9611584327086883,0.8774471825694966,1.0
+pangram_ai,rewrite,gpt-4o-2024-08-06,chatgpt,general_discussion,,7,0.0865874363327674,0.006333687798359923,0.1845730101587458
+pangram_assisted,rewrite,gpt-4o-2024-08-06,chatgpt,general_discussion,,7,0.6553480475382003,0.34979161654278157,0.9132047365412498
+pangram_ai,rewrite,gpt-4o-2024-08-06,chatgpt,abstract,,8,0.0,0.0,0.0
+pangram_assisted,rewrite,gpt-4o-2024-08-06,chatgpt,abstract,,8,1.0,1.0,1.0
+pangram_ai,rewrite,gpt-4o-2024-08-06,chatgpt,introduction,,6,0.14155844155844155,0.0,0.49330636509923115
+pangram_assisted,rewrite,gpt-4o-2024-08-06,chatgpt,introduction,,6,0.8519480519480519,0.5281385281385281,1.0
+pangram_ai,rewrite,gpt-4o-2024-08-06,chatgpt,theory,,4,,,
+pangram_assisted,rewrite,gpt-4o-2024-08-06,chatgpt,theory,,4,,,
+pangram_ai,rewrite,gpt-5-2025-08-07,chatgpt,front,,21,0.042538107054236086,0.0,0.10717712458842482
+pangram_assisted,rewrite,gpt-5-2025-08-07,chatgpt,front,,21,0.8816022686990429,0.7679696776733913,0.9758804449842655
+pangram_ai,rewrite,gpt-5-2025-08-07,chatgpt,general_discussion,,7,0.1045510455104551,0.0,0.2356746765249538
+pangram_assisted,rewrite,gpt-5-2025-08-07,chatgpt,general_discussion,,7,0.8954489544895449,0.7642979703324597,1.0
+pangram_ai,rewrite,gpt-5-2025-08-07,chatgpt,abstract,,6,0.0,0.0,0.0
+pangram_assisted,rewrite,gpt-5-2025-08-07,chatgpt,abstract,,6,0.8831460674157303,0.6281287246722288,1.0
+pangram_ai,rewrite,gpt-5-2025-08-07,chatgpt,introduction,,5,0.21352313167259787,0.0,0.3973941368078176
+pangram_assisted,rewrite,gpt-5-2025-08-07,chatgpt,introduction,,5,0.6565836298932385,0.3301134873095337,1.0
+pangram_ai,rewrite,gpt-5-2025-08-07,chatgpt,theory,,10,0.0,0.0,0.0
+pangram_assisted,rewrite,gpt-5-2025-08-07,chatgpt,theory,,10,0.972972972972973,0.9336471498234765,1.0
+marker_index,original,all,,front,,229,0.47099,0.466493,0.477702
+marker_index,proofread,all,,front,,229,0.470992,0.466484,0.47766
+marker_index,proofread,all,chatgpt,front,,77,0.472963,0.466076,0.486578
+marker_index,proofread,all,claude,front,,76,0.46648,0.466211,0.46678
+marker_index,proofread,all,gemini,front,,76,0.473508,0.466696,0.487626
+marker_index,proofread,Gemini 4 Hydrogen (Low),gemini,front,,38,0.466949,0.466569,0.467283
+marker_index,proofread,Gemini 4 Neon (Low),gemini,front,,38,0.480066,0.466627,0.507461
+marker_index,proofread,claude-opus-4-5,claude,front,,25,0.466435,0.46615,0.466745
+marker_index,proofread,claude-sonnet-4-6,claude,front,,26,0.466406,0.466122,0.466739
+marker_index,proofread,claude-sonnet-5-5,claude,front,,25,0.466603,0.466287,0.466937
+marker_index,proofread,gpt-4.1-2025-04-14,chatgpt,front,,25,0.466474,0.466134,0.466853
+marker_index,proofread,gpt-4o-2024-08-06,chatgpt,front,,25,0.466238,0.465951,0.466575
+marker_index,proofread,gpt-5-2025-08-07,chatgpt,front,,27,0.485197,0.466083,0.525184
+marker_index,language_edit,all,,front,,229,0.477699,0.468917,0.488503
+marker_index,language_edit,all,chatgpt,front,,77,0.479832,0.46618,0.499423
+marker_index,language_edit,all,claude,front,,76,0.479706,0.466424,0.500433
+marker_index,language_edit,all,gemini,front,,76,0.473531,0.466701,0.487101
+marker_index,language_edit,Gemini 4 Hydrogen (Low),gemini,front,,38,0.466949,0.466606,0.467286
+marker_index,language_edit,Gemini 4 Neon (Low),gemini,front,,38,0.480113,0.466619,0.507715
+marker_index,language_edit,claude-opus-4-5,claude,front,,25,0.466435,0.466141,0.466783
+marker_index,language_edit,claude-sonnet-4-6,claude,front,,26,0.484737,0.46621,0.523703
+marker_index,language_edit,claude-sonnet-5-5,claude,front,,25,0.487744,0.466403,0.532538
+marker_index,language_edit,gpt-4.1-2025-04-14,chatgpt,front,,25,0.466474,0.466125,0.466847
+marker_index,language_edit,gpt-4o-2024-08-06,chatgpt,front,,25,0.487213,0.466024,0.529268
+marker_index,language_edit,gpt-5-2025-08-07,chatgpt,front,,27,0.485367,0.466088,0.525786
+marker_index,rewrite,all,,front,,222,0.475776,0.46869,0.485783
+marker_index,rewrite,all,chatgpt,front,,77,0.479528,0.466117,0.499856
+marker_index,rewrite,all,claude,front,,74,0.480392,0.466424,0.500514
+marker_index,rewrite,all,gemini,front,,71,0.466896,0.466562,0.467231
+marker_index,rewrite,Gemini 4 Hydrogen (Low),gemini,front,,34,0.466979,0.4666,0.467327
+marker_index,rewrite,Gemini 4 Neon (Low),gemini,front,,37,0.466819,0.466492,0.467134
+marker_index,rewrite,claude-opus-4-5,claude,front,,25,0.466435,0.466122,0.466737
+marker_index,rewrite,claude-sonnet-4-6,claude,front,,26,0.485852,0.466213,0.520625
+marker_index,rewrite,claude-sonnet-5-5,claude,front,,23,0.489391,0.466283,0.538189
+marker_index,rewrite,gpt-4.1-2025-04-14,chatgpt,front,,25,0.486501,0.466157,0.526875
+marker_index,rewrite,gpt-4o-2024-08-06,chatgpt,front,,25,0.486769,0.465971,0.528187
+marker_index,rewrite,gpt-5-2025-08-07,chatgpt,front,,27,0.466366,0.466046,0.466729
+marker_index,outline,all,,front,,223,0.532719,0.510472,0.556098
+marker_index,outline,all,chatgpt,front,,73,0.613936,0.567791,0.662993
+marker_index,outline,all,claude,front,,74,0.499807,0.474052,0.526534
+marker_index,outline,all,gemini,front,,76,0.486754,0.466969,0.51054
+marker_index,outline,Gemini 4 Hydrogen (Low),gemini,front,,38,0.480346,0.466701,0.512975
+marker_index,outline,Gemini 4 Neon (Low),gemini,front,,38,0.493163,0.466809,0.529306
+marker_index,outline,claude-opus-4-5,claude,front,,23,0.551833,0.48788,0.617852
+marker_index,outline,claude-sonnet-4-6,claude,front,,26,0.485712,0.466259,0.520218
+marker_index,outline,claude-sonnet-5-5,claude,front,,25,0.466603,0.466283,0.466927
+marker_index,outline,gpt-4.1-2025-04-14,chatgpt,front,,25,0.596137,0.51996,0.686504
+marker_index,outline,gpt-4o-2024-08-06,chatgpt,front,,25,0.713035,0.627256,0.795223
+marker_index,outline,gpt-5-2025-08-07,chatgpt,front,,23,0.525565,0.466299,0.591138
+marker_index,original,all,,general_discussion,,79,0.466622,0.46641,0.466814
+marker_index,proofread,all,,general_discussion,,78,0.466606,0.466408,0.466806
+marker_index,proofread,all,chatgpt,general_discussion,,26,0.466444,0.466105,0.466792
+marker_index,proofread,all,claude,general_discussion,,25,0.466382,0.466105,0.46668
+marker_index,proofread,all,gemini,general_discussion,,27,0.466969,0.466617,0.467305
+marker_index,proofread,Gemini 4 Hydrogen (Low),gemini,general_discussion,,14,0.466878,0.466391,0.467319
+marker_index,proofread,Gemini 4 Neon (Low),gemini,general_discussion,,13,0.467066,0.466567,0.467484
+marker_index,proofread,claude-opus-4-5,claude,general_discussion,,9,0.466149,0.465801,0.466626
+marker_index,proofread,claude-sonnet-4-6,claude,general_discussion,,8,0.466226,0.465883,0.466688
+marker_index,proofread,claude-sonnet-5-5,claude,general_discussion,,8,0.4668,0.466292,0.467367
+marker_index,proofread,gpt-4.1-2025-04-14,chatgpt,general_discussion,,8,0.466279,0.465771,0.466924
+marker_index,proofread,gpt-4o-2024-08-06,chatgpt,general_discussion,,9,0.466475,0.465924,0.467115
+marker_index,proofread,gpt-5-2025-08-07,chatgpt,general_discussion,,9,0.466559,0.466007,0.467199
+marker_index,language_edit,all,,general_discussion,,79,0.466622,0.46643,0.466818
+marker_index,language_edit,all,chatgpt,general_discussion,,26,0.466444,0.466125,0.466835
+marker_index,language_edit,all,claude,general_discussion,,26,0.46644,0.466164,0.466756
+marker_index,language_edit,all,gemini,general_discussion,,27,0.466969,0.466621,0.467284
+marker_index,language_edit,Gemini 4 Hydrogen (Low),gemini,general_discussion,,14,0.466878,0.466378,0.46728
+marker_index,language_edit,Gemini 4 Neon (Low),gemini,general_discussion,,13,0.467066,0.466611,0.467472
+marker_index,language_edit,claude-opus-4-5,claude,general_discussion,,9,0.466149,0.465802,0.4667
+marker_index,language_edit,claude-sonnet-4-6,claude,general_discussion,,8,0.466226,0.465836,0.466688
+marker_index,language_edit,claude-sonnet-5-5,claude,general_discussion,,9,0.466922,0.466457,0.467479
+marker_index,language_edit,gpt-4.1-2025-04-14,chatgpt,general_discussion,,8,0.466279,0.465771,0.466877
+marker_index,language_edit,gpt-4o-2024-08-06,chatgpt,general_discussion,,9,0.466475,0.465882,0.467115
+marker_index,language_edit,gpt-5-2025-08-07,chatgpt,general_discussion,,9,0.466559,0.466007,0.467262
+marker_index,rewrite,all,,general_discussion,,77,0.47993,0.466499,0.500344
+marker_index,rewrite,all,chatgpt,general_discussion,,26,0.486744,0.466193,0.529782
+marker_index,rewrite,all,claude,general_discussion,,25,0.466382,0.466112,0.46668
+marker_index,rewrite,all,gemini,general_discussion,,26,0.486143,0.466699,0.52723
+marker_index,rewrite,Gemini 4 Hydrogen (Low),gemini,general_discussion,,14,0.466878,0.466358,0.467354
+marker_index,rewrite,Gemini 4 Neon (Low),gemini,general_discussion,,12,0.508619,0.466648,0.603113
+marker_index,rewrite,claude-opus-4-5,claude,general_discussion,,8,0.46593,0.465724,0.466155
+marker_index,rewrite,claude-sonnet-4-6,claude,general_discussion,,8,0.466226,0.465836,0.466706
+marker_index,rewrite,claude-sonnet-5-5,claude,general_discussion,,9,0.466922,0.46641,0.467479
+marker_index,rewrite,gpt-4.1-2025-04-14,chatgpt,general_discussion,,8,0.466279,0.465771,0.466971
+marker_index,rewrite,gpt-4o-2024-08-06,chatgpt,general_discussion,,9,0.525121,0.46617,0.642703
+marker_index,rewrite,gpt-5-2025-08-07,chatgpt,general_discussion,,9,0.466559,0.466007,0.467199
+marker_index,outline,all,,general_discussion,,74,0.540928,0.502925,0.58532
+marker_index,outline,all,chatgpt,general_discussion,,21,0.593424,0.509314,0.680439
+marker_index,outline,all,claude,general_discussion,,26,0.51932,0.466589,0.580781
+marker_index,outline,all,gemini,general_discussion,,27,0.520905,0.467092,0.583335
+marker_index,outline,Gemini 4 Hydrogen (Low),gemini,general_discussion,,14,0.502042,0.466585,0.580448
+marker_index,outline,Gemini 4 Neon (Low),gemini,general_discussion,,13,0.541219,0.466794,0.666488
+marker_index,outline,claude-opus-4-5,claude,general_discussion,,9,0.521681,0.46586,0.632619
+marker_index,outline,claude-sonnet-4-6,claude,general_discussion,,8,0.575611,0.466273,0.697886
+marker_index,outline,claude-sonnet-5-5,claude,general_discussion,,9,0.466922,0.46641,0.467479
+marker_index,outline,gpt-4.1-2025-04-14,chatgpt,general_discussion,,8,0.628376,0.517455,0.790104
+marker_index,outline,gpt-4o-2024-08-06,chatgpt,general_discussion,,9,0.618786,0.514522,0.769893
+marker_index,outline,gpt-5-2025-08-07,chatgpt,general_discussion,,4,,,

@@ -1,0 +1,3 @@
+key,value,type
+title,PANGRAM 4.1: TEXTS ABOVE TWO SHARES OF AI-GENERATED WORDS AND IN FOUR BANDS OF THE AI-ASSISTANCE SCORE,text
+note,"Percent of texts [95 percent interval], the census's share estimated from the texts that Pangram scored, each journal and half-year weighted by its number of articles, as in Table WA-C7. A text is the abstract, introduction and conceptual background as one text, or the general discussion as another. The cut-offs of 20 and 50 percent of words AI-generated are those of Caldara and Fernández-Villaverde (2026); the bands of the AI-assistance score, averaged over a text's passages by their words, are those of Gartenberg et al. (2026).",text

@@ -1,0 +1,29 @@
+{
+ "lit_pg41_release_date": {
+  "value": "October 19, 2026"
+ },
+ "lit_pg41_fp_n": {
+  "value": 781981
+ },
+ "lit_pg41_fp": {
+  "value": 70
+ },
+ "lit_pg41_fpr_pct": {
+  "value": "0.0090"
+ },
+ "lit_pg41_fn_n": {
+  "value": 520000
+ },
+ "lit_pg41_fn": {
+  "value": 1899
+ },
+ "lit_pg41_fnr_pct": {
+  "value": "0.3652"
+ },
+ "lit_pg41_generators": {
+  "value": 26
+ },
+ "lit_pg41_min_words": {
+  "value": 50
+ }
+}

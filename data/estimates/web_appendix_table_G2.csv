@@ -1,0 +1,49 @@
+Measure,Kind of use,Period,Observed,False alarms,Detection,Edited paragraphs,Corrected share
+Words AI-generated,Proofreading,Online from 2023,3.63,0.00,0.0,139,
+Words AI-generated,Proofreading,2023,0.03,0.00,0.0,139,
+Words AI-generated,Proofreading,2024,0.16,0.00,0.0,139,
+Words AI-generated,Proofreading,2025,2.27,0.00,0.0,139,
+Words AI-generated,Proofreading,2026,11.51,0.00,0.0,139,
+Words AI-generated,Proofreading,"July 1 to December 1, 2026",16.32,0.00,0.0,139,
+Words AI-generated,Language editing,Online from 2023,3.63,0.00,0.3,139,100.0
+Words AI-generated,Language editing,2023,0.03,0.00,0.3,139,11.3
+Words AI-generated,Language editing,2024,0.16,0.00,0.3,139,54.1
+Words AI-generated,Language editing,2025,2.27,0.00,0.3,139,100.0
+Words AI-generated,Language editing,2026,11.51,0.00,0.3,139,100.0
+Words AI-generated,Language editing,"July 1 to December 1, 2026",16.32,0.00,0.3,139,100.0
+Words AI-generated,Rewriting in the model's own words,Online from 2023,3.63,0.00,7.7,136,"47.4 [29.5, 86.5]"
+Words AI-generated,Rewriting in the model's own words,2023,0.03,0.00,7.7,136,"0.4 [0.0, 1.4]"
+Words AI-generated,Rewriting in the model's own words,2024,0.16,0.00,7.7,136,"2.1 [0.8, 4.8]"
+Words AI-generated,Rewriting in the model's own words,2025,2.27,0.00,7.7,136,"29.7 [16.9, 57.4]"
+Words AI-generated,Rewriting in the model's own words,2026,11.51,0.00,7.7,136,"100.0 [94.9, 100.0]"
+Words AI-generated,Rewriting in the model's own words,"July 1 to December 1, 2026",16.32,0.00,7.6,136,"100.0 [100.0, 100.0]"
+Words AI-generated,Writing from an outline,Online from 2023,3.63,0.00,79.0,128,"4.6 [3.7, 5.6]"
+Words AI-generated,Writing from an outline,2023,0.03,0.00,79.0,128,"0.0 [0.0, 0.1]"
+Words AI-generated,Writing from an outline,2024,0.16,0.00,79.0,128,"0.2 [0.1, 0.4]"
+Words AI-generated,Writing from an outline,2025,2.27,0.00,79.0,128,"2.9 [1.9, 4.0]"
+Words AI-generated,Writing from an outline,2026,11.51,0.00,79.0,128,"14.6 [11.6, 17.9]"
+Words AI-generated,Writing from an outline,"July 1 to December 1, 2026",16.32,0.00,79.3,128,"20.6 [15.4, 26.3]"
+Words AI-generated or AI-assisted,Proofreading,Online from 2023,4.87,0.00,0.0,139,
+Words AI-generated or AI-assisted,Proofreading,2023,0.05,0.00,0.0,139,
+Words AI-generated or AI-assisted,Proofreading,2024,0.80,0.00,0.0,139,
+Words AI-generated or AI-assisted,Proofreading,2025,3.83,0.00,0.0,139,
+Words AI-generated or AI-assisted,Proofreading,2026,14.09,0.00,0.0,139,
+Words AI-generated or AI-assisted,Proofreading,"July 1 to December 1, 2026",19.11,0.00,0.0,139,
+Words AI-generated or AI-assisted,Language editing,Online from 2023,4.87,0.00,42.6,139,"11.4 [9.0, 14.4]"
+Words AI-generated or AI-assisted,Language editing,2023,0.05,0.00,42.6,139,"0.1 [0.0, 0.3]"
+Words AI-generated or AI-assisted,Language editing,2024,0.80,0.00,42.6,139,"1.9 [0.7, 3.6]"
+Words AI-generated or AI-assisted,Language editing,2025,3.83,0.00,42.6,139,"9.0 [6.5, 12.3]"
+Words AI-generated or AI-assisted,Language editing,2026,14.09,0.00,42.6,139,"33.0 [25.6, 42.5]"
+Words AI-generated or AI-assisted,Language editing,"July 1 to December 1, 2026",19.11,0.00,41.0,139,"46.6 [33.6, 63.2]"
+Words AI-generated or AI-assisted,Rewriting in the model's own words,Online from 2023,4.87,0.00,95.2,136,"5.1 [4.2, 6.0]"
+Words AI-generated or AI-assisted,Rewriting in the model's own words,2023,0.05,0.00,95.2,136,"0.0 [0.0, 0.1]"
+Words AI-generated or AI-assisted,Rewriting in the model's own words,2024,0.80,0.00,95.2,136,"0.8 [0.3, 1.6]"
+Words AI-generated or AI-assisted,Rewriting in the model's own words,2025,3.83,0.00,95.2,136,"4.0 [3.1, 5.1]"
+Words AI-generated or AI-assisted,Rewriting in the model's own words,2026,14.09,0.00,95.2,136,"14.8 [12.1, 17.9]"
+Words AI-generated or AI-assisted,Rewriting in the model's own words,"July 1 to December 1, 2026",19.11,0.00,95.0,136,"20.1 [15.5, 25.1]"
+Words AI-generated or AI-assisted,Writing from an outline,Online from 2023,4.87,0.00,97.9,128,"5.0 [4.1, 5.9]"
+Words AI-generated or AI-assisted,Writing from an outline,2023,0.05,0.00,97.9,128,"0.0 [0.0, 0.1]"
+Words AI-generated or AI-assisted,Writing from an outline,2024,0.80,0.00,97.9,128,"0.8 [0.3, 1.6]"
+Words AI-generated or AI-assisted,Writing from an outline,2025,3.83,0.00,97.9,128,"3.9 [2.9, 5.0]"
+Words AI-generated or AI-assisted,Writing from an outline,2026,14.09,0.00,97.9,128,"14.4 [11.8, 17.3]"
+Words AI-generated or AI-assisted,Writing from an outline,"July 1 to December 1, 2026",19.11,0.00,97.9,128,"19.5 [15.2, 23.8]"

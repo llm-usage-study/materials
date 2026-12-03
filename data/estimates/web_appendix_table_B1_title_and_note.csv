@@ -1,0 +1,3 @@
+key,value,type
+title,"ARTICLES WHOSE TEXTS PASSED THE CHECK AGAINST THE ARTICLE PDF, BY JOURNAL",text
+note,"Articles. Each text was cut from the article and checked against the page images of its PDF; only texts that passed were scored. A text that did not pass is one whose PDF we obtained after the other texts were checked, or whose cut text did not match its PDF.",text

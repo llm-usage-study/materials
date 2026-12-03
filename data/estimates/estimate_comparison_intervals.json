@@ -1,0 +1,89 @@
+{
+ "ev_outer_2021_all_hi_pct": {
+  "value": 0.8
+ },
+ "ev_outer_2021_all_lo_pct": {
+  "value": 0.0
+ },
+ "ev_outer_2021_all_pct": {
+  "value": 0.0
+ },
+ "ev_outer_2021_five_hi_pct": {
+  "value": 2.8
+ },
+ "ev_outer_2021_five_lo_pct": {
+  "value": 0.0
+ },
+ "ev_outer_2021_five_pct": {
+  "value": 0.0
+ },
+ "ev_outer_2021_ijrm_hi_pct": {
+  "value": 4.3
+ },
+ "ev_outer_2021_ijrm_lo_pct": {
+  "value": 0.0
+ },
+ "ev_outer_2021_ijrm_pct": {
+  "value": 0.0
+ },
+ "ev_outer_2021_jams_hi_pct": {
+  "value": 5.7
+ },
+ "ev_outer_2021_jams_lo_pct": {
+  "value": 0.0
+ },
+ "ev_outer_2021_jams_pct": {
+  "value": 0.0
+ },
+ "ev_outer_2021_jcp_hi_pct": {
+  "value": 6.7
+ },
+ "ev_outer_2021_jcp_lo_pct": {
+  "value": 0.0
+ },
+ "ev_outer_2021_jcp_pct": {
+  "value": 0.0
+ },
+ "ev_outer_2021_jcr_hi_pct": {
+  "value": 8.5
+ },
+ "ev_outer_2021_jcr_lo_pct": {
+  "value": 0.0
+ },
+ "ev_outer_2021_jcr_pct": {
+  "value": 0.3
+ },
+ "ev_outer_2021_jm_hi_pct": {
+  "value": 4.6
+ },
+ "ev_outer_2021_jm_lo_pct": {
+  "value": 0.0
+ },
+ "ev_outer_2021_jm_pct": {
+  "value": 0.0
+ },
+ "ev_outer_2021_jmr_hi_pct": {
+  "value": 4.5
+ },
+ "ev_outer_2021_jmr_lo_pct": {
+  "value": 0.0
+ },
+ "ev_outer_2021_jmr_pct": {
+  "value": 0.0
+ },
+ "ev_outer_2021_mksc_hi_pct": {
+  "value": 7.4
+ },
+ "ev_outer_2021_mksc_lo_pct": {
+  "value": 0.0
+ },
+ "ev_outer_2021_mksc_pct": {
+  "value": 1.0
+ },
+ "ev_outer_boot": {
+  "value": 200
+ },
+ "ev_outer_version": {
+  "value": "abcde"
+ }
+}

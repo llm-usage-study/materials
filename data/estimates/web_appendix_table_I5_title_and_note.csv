@@ -1,0 +1,3 @@
+key,value,type
+title,"PANGRAM 4.1 ON ALL PASSAGES AND ON HIGH-CONFIDENCE PASSAGES ONLY, BY HALF-YEAR",text
+note,"Share of words in passages with the label, in percent [95 percent interval over articles]; the second column of each pair counts only the passages that Pangram scores with High confidence.",text

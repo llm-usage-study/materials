@@ -1,0 +1,3 @@
+key,value,type
+title,THE ANSWERS OF EACH MODEL,text
+note,"We counted every reference paragraph, with one answer for each model and paragraph: the last answer written for the paragraph's current text. We discarded an answer for the first of these reasons that applied: no answer, a second model in the call, stopped at its length limit, refused, mostly a list, length far from the original's, copied the original, not in English. Answers discarded, all models: refused, 1; mostly a list, 632; length far from the original's, 150. The median lengths are of the kept answers and of the paragraphs that they answered.",text

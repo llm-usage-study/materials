@@ -1,0 +1,3 @@
+key,value,type
+title,"ARTICLES BY THE KIND OF AI-USE STATEMENT THEY PRINT, BY JOURNAL AND YEAR",text
+note,"Each article is counted once, under the first of these kinds that its text states: use for writing or editing (Writing), use for translating text, study materials or data (Translation), and use in the research itself (Research method or materials). No statement of use counts the articles whose whole text was searched with no statement, among them those whose text names AI without declaring its use. Not read counts the articles whose file we did not have when we searched for statements.",text

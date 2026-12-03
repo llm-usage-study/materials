@@ -1,0 +1,3 @@
+Following the initial step of reverse-engineering the author’s writing process by compressing a text segment from a paper, you now enter the second phase. Here, your objective is to expand upon the concise version previously crafted. This stage simulates how an author elaborates on the distilled thoughts and key points, enriching them into a detailed, structured narrative.
+
+Given the concise output from the previous step, your task is to develop it into a fully fleshed-out text.

@@ -1,0 +1,3 @@
+key,value,type
+title,"PANGRAM 4.1: SHARE OF WORDS BY LABEL AND BY CLASS PROBABILITY, BY HALF-YEAR",text
+note,"Labelled: the share of words in passages that Pangram labels AI-generated or AI-assisted. Expected: the share of words weighted by each passage's probability of that class, with no threshold. Percent [95 percent interval over articles]; the abstract, introduction and conceptual background and the general discussion together, except the last column, which gives the abstract, introduction and conceptual background alone.",text

@@ -1,0 +1,280 @@
+{
+  "adapted_summary": {
+    "switches": {
+      "strat": true,
+      "scrub": true,
+      "eb": true,
+      "eb_shift": true,
+      "calib": true,
+      "winsor": true,
+      "shrink_a": true
+    },
+    "fit_years": [
+      "2021"
+    ],
+    "fit_folds": [
+      "2021Q1",
+      "2021Q2",
+      "2021Q3",
+      "2021Q4"
+    ],
+    "sections": [
+      "abstract"
+    ],
+    "journals": [
+      "CS",
+      "Math",
+      "Phys"
+    ],
+    "words": {
+      "abstract": 3545
+    },
+    "kP": {
+      "abstract": 400
+    },
+    "kD": {
+      "abstract": 400
+    },
+    "kE": {
+      "abstract": 800
+    },
+    "b": {
+      "abstract": 0.3914078485963016
+    },
+    "a_sec": {
+      "abstract": 0.12639696989972116
+    },
+    "a": {
+      "CS|abstract": 0.13640938506209643,
+      "Math|abstract": 0.1661691464203896,
+      "Phys|abstract": 0.08738787993180294
+    },
+    "cap": {
+      "abstract": 7.863240106269679
+    },
+    "shrink_a": {
+      "abstract": 640.0
+    }
+  },
+  "by_field_year": {
+    "original": [
+      {
+        "journal": "CS",
+        "year": "2022",
+        "n_articles": 240,
+        "n_sentences": 1862,
+        "alpha_mle": 0.0192,
+        "lo_article": 0.0092,
+        "hi_article": 0.0319,
+        "rbar_minus_1": 2.2835
+      },
+      {
+        "journal": "CS",
+        "year": "2023",
+        "n_articles": 240,
+        "n_sentences": 1956,
+        "alpha_mle": 0.0526,
+        "lo_article": 0.0319,
+        "hi_article": 0.0736,
+        "rbar_minus_1": 5.2563
+      },
+      {
+        "journal": "CS",
+        "year": "2024",
+        "n_articles": 240,
+        "n_sentences": 1873,
+        "alpha_mle": 0.0483,
+        "lo_article": 0.0333,
+        "hi_article": 0.0658,
+        "rbar_minus_1": 6.6421
+      },
+      {
+        "journal": "Math",
+        "year": "2022",
+        "n_articles": 240,
+        "n_sentences": 1294,
+        "alpha_mle": 0.0014,
+        "lo_article": 0.0,
+        "hi_article": 0.0082,
+        "rbar_minus_1": 0.3266
+      },
+      {
+        "journal": "Math",
+        "year": "2023",
+        "n_articles": 240,
+        "n_sentences": 1335,
+        "alpha_mle": 0.0094,
+        "lo_article": 0.0,
+        "hi_article": 0.0212,
+        "rbar_minus_1": 1.0087
+      },
+      {
+        "journal": "Math",
+        "year": "2024",
+        "n_articles": 240,
+        "n_sentences": 1188,
+        "alpha_mle": 0.0272,
+        "lo_article": 0.004,
+        "hi_article": 0.0464,
+        "rbar_minus_1": 4.702
+      },
+      {
+        "journal": "Phys",
+        "year": "2022",
+        "n_articles": 240,
+        "n_sentences": 1692,
+        "alpha_mle": 0.1156,
+        "lo_article": 0.084,
+        "hi_article": 0.1454,
+        "rbar_minus_1": 876.0373
+      },
+      {
+        "journal": "Phys",
+        "year": "2023",
+        "n_articles": 240,
+        "n_sentences": 1746,
+        "alpha_mle": 0.1527,
+        "lo_article": 0.1123,
+        "hi_article": 0.1966,
+        "rbar_minus_1": 3091601.1697
+      },
+      {
+        "journal": "Phys",
+        "year": "2024",
+        "n_articles": 240,
+        "n_sentences": 1618,
+        "alpha_mle": 0.1388,
+        "lo_article": 0.1131,
+        "hi_article": 0.1761,
+        "rbar_minus_1": 11152.9574
+      }
+    ],
+    "adapted": [
+      {
+        "journal": "CS",
+        "year": "2022",
+        "n_articles": 240,
+        "n_sentences": 1862,
+        "alpha_mle": 0.0,
+        "lo_article": 0.0,
+        "hi_article": 0.0,
+        "rbar_minus_1": -0.1193
+      },
+      {
+        "journal": "CS",
+        "year": "2023",
+        "n_articles": 240,
+        "n_sentences": 1956,
+        "alpha_mle": 0.0,
+        "lo_article": 0.0,
+        "hi_article": 0.0223,
+        "rbar_minus_1": -0.0151
+      },
+      {
+        "journal": "CS",
+        "year": "2024",
+        "n_articles": 240,
+        "n_sentences": 1873,
+        "alpha_mle": 0.0,
+        "lo_article": 0.0,
+        "hi_article": 0.0224,
+        "rbar_minus_1": -0.0285
+      },
+      {
+        "journal": "Math",
+        "year": "2022",
+        "n_articles": 240,
+        "n_sentences": 1294,
+        "alpha_mle": 0.0,
+        "lo_article": 0.0,
+        "hi_article": 0.0091,
+        "rbar_minus_1": -0.1327
+      },
+      {
+        "journal": "Math",
+        "year": "2023",
+        "n_articles": 240,
+        "n_sentences": 1335,
+        "alpha_mle": 0.0,
+        "lo_article": 0.0,
+        "hi_article": 0.0083,
+        "rbar_minus_1": -0.069
+      },
+      {
+        "journal": "Math",
+        "year": "2024",
+        "n_articles": 240,
+        "n_sentences": 1188,
+        "alpha_mle": 0.0493,
+        "lo_article": 0.0155,
+        "hi_article": 0.0784,
+        "rbar_minus_1": 0.3356
+      },
+      {
+        "journal": "Phys",
+        "year": "2022",
+        "n_articles": 240,
+        "n_sentences": 1692,
+        "alpha_mle": 0.0,
+        "lo_article": 0.0,
+        "hi_article": 0.0,
+        "rbar_minus_1": -0.231
+      },
+      {
+        "journal": "Phys",
+        "year": "2023",
+        "n_articles": 240,
+        "n_sentences": 1746,
+        "alpha_mle": 0.0,
+        "lo_article": 0.0,
+        "hi_article": 0.0237,
+        "rbar_minus_1": -0.0489
+      },
+      {
+        "journal": "Phys",
+        "year": "2024",
+        "n_articles": 240,
+        "n_sentences": 1618,
+        "alpha_mle": 0.0,
+        "lo_article": 0.0,
+        "hi_article": 0.0171,
+        "rbar_minus_1": -0.1264
+      }
+    ]
+  },
+  "known_share_mixes": [
+    {
+      "alpha_true": 0.0,
+      "original_alpha": 0.0453,
+      "adapted_alpha": 0.0,
+      "original_rbar_minus_1": 21.7957,
+      "adapted_rbar_minus_1": -0.2177
+    },
+    {
+      "alpha_true": 0.1,
+      "original_alpha": 0.1064,
+      "adapted_alpha": 0.0771,
+      "original_rbar_minus_1": 175605.0374,
+      "adapted_rbar_minus_1": 0.6383
+    },
+    {
+      "alpha_true": 0.2,
+      "original_alpha": 0.1827,
+      "adapted_alpha": 0.1896,
+      "original_rbar_minus_1": 9755357.4239,
+      "adapted_rbar_minus_1": 1.6649
+    },
+    {
+      "alpha_true": 0.3,
+      "original_alpha": 0.2489,
+      "adapted_alpha": 0.2958,
+      "original_rbar_minus_1": 239134.5248,
+      "adapted_rbar_minus_1": 2.5023
+    }
+  ],
+  "mix_mae": {
+    "original": 0.03,
+    "adapted": 0.0094
+  },
+  "n_boot": 50
+}

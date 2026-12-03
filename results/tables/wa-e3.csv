@@ -1,0 +1,162 @@
+sign,set,label,kind,unit,articles_before,articles_after,words_before,words_after,rate_before,rate_after,ratio,lo,hi,matches_before,matches_after
+em_dash,figure6,Em dash,count,per_million_words,1592,1588,7806736.0,8048231.0,1375.09,1532.14,1.11421,1.02559,1.20804,10735.0,12331.0
+colon_in_text,figure6,Colon inside a sentence,count,per_million_words,1592,1588,7806736.0,8048231.0,1140.94,1381.05,1.21045,1.1425,1.28202,8907.0,11115.0
+semicolon,figure6,Semicolon,count,per_million_words,1592,1588,7806736.0,8048231.0,6348.88,6436.2,1.01375,0.967979,1.06098,49564.0,51800.0
+parenthesis,figure6,Parenthesis,count,per_million_words,1592,1588,7806736.0,8048231.0,4388.39,4307.78,0.981631,0.937545,1.02757,34259.0,34670.0
+st_sent_len_mean,figure6,Mean sentence length in words,stat,mean,1592,1588,7806736.0,8048231.0,25.9718,25.4303,0.97915,0.970676,0.987553,,
+st_sent_len_sd,figure6,Spread of sentence length in words,stat,mean,1592,1588,7806736.0,8048231.0,11.1641,10.846,0.971504,0.959994,0.983005,,
+st_short_sent,figure6,Share of sentences under six words,stat,mean,1592,1588,7806736.0,8048231.0,0.00603823,0.00750754,1.24333,1.10879,1.38695,,
+s_not_only,figure6,"""Not only ... but also""",count,per_million_words,1592,1588,7806736.0,8048231.0,223.525,250.49,1.12063,1.0254,1.22339,1745.0,2016.0
+s_ing_tail,figure6,Participial clause at the end of a sentence,count,per_million_words,1592,1588,7806736.0,8048231.0,298.204,630.325,2.11374,1.96512,2.28286,2328.0,5073.0
+s_triplet,figure6,List of exactly three items,count,per_million_words,1592,1588,7806736.0,8048231.0,944.825,1136.52,1.20289,1.13294,1.27226,7376.0,9147.0
+s_not_x_but_y,figure6,"""Not X but Y""",count,per_million_words,1592,1588,7806736.0,8048231.0,8.83852,13.5433,1.53231,1.06742,2.16649,69.0,109.0
+s_its_not_its,figure6,"""It's not X, it's Y""",count,per_million_words,1592,1588,7806736.0,8048231.0,0.384284,0.372753,0.969994,0.0,4.78277,3.0,3.0
+s_announce_colon,figure6,Announcement before a colon,count,per_million_words,1592,1588,7806736.0,8048231.0,0.128095,0.621255,4.84997,0.647693,8.96973,1.0,5.0
+g_reduced_orc,figure6,"Object relative clause without ""that""",count,per_million_words,1592,1588,7806736.0,8048231.0,967.498,980.961,1.01392,0.956366,1.07063,7553.0,7895.0
+g_inanimate_subject,figure6,A thing as the subject of a person's verb,count,per_million_words,1592,1588,7806736.0,8048231.0,5590.17,6353.82,1.13661,1.10755,1.16522,43641.0,51137.0
+g_stacked_nouns,figure6,Three or more nouns in a row,count,per_million_words,1592,1588,7806736.0,8048231.0,5187.57,5203.38,1.00305,0.946668,1.06125,40498.0,41878.0
+st_ttr,figure6,Variety of words (type-token ratio),stat,mean,1592,1588,7806736.0,8048231.0,0.708092,0.723674,1.02201,1.01899,1.02502,,
+curly_quotes,figure6,Curly quotation marks,count,per_million_words,1592,1588,7806736.0,8048231.0,5179.5,5068.57,0.978582,0.909587,1.05341,40435.0,40793.0
+g_subject_verb_gap,figure6,Distance between a subject and its verb,pair_mean,mean,1592,1588,7806736.0,8048231.0,1.18606,1.10172,0.928895,0.91195,0.946454,,
+ev_reinhart2025_biber_f_01_past_tense,figure6,Past tense,count,per_million_words,1592,1588,7806736.0,8048231.0,6489.78,6236.15,0.960919,0.909906,1.0148,50664.0,50190.0
+ev_reinhart2025_biber_f_02_perfect_aspect,figure6,Perfect aspect,count,per_million_words,1592,1588,7806736.0,8048231.0,3351.98,2980.41,0.889149,0.856097,0.926307,26168.0,23987.0
+ev_reinhart2025_biber_f_03_present_tense,figure6,Present tense,count,per_million_words,1592,1588,7806736.0,8048231.0,57185.5,57805.9,1.01085,0.999912,1.02158,446432.0,465235.0
+ev_reinhart2025_biber_f_04_place_adverbials,figure6,Adverbs of place,count,per_million_words,1592,1588,7806736.0,8048231.0,1807.93,2093.26,1.15782,1.09968,1.22069,14114.0,16847.0
+ev_reinhart2025_biber_f_05_time_adverbials,figure6,Adverbs of time,count,per_million_words,1592,1588,7806736.0,8048231.0,1102.64,1081.48,0.980812,0.919182,1.0417,8608.0,8704.0
+ev_reinhart2025_biber_f_06_first_person_pronouns,figure6,First-person pronouns,count,per_million_words,1592,1588,7806736.0,8048231.0,12255.8,12582.3,1.02664,0.993244,1.05866,95678.0,101265.0
+ev_reinhart2025_biber_f_07_second_person_pronouns,figure6,Second-person pronouns,count,per_million_words,1592,1588,7806736.0,8048231.0,209.05,269.749,1.29035,1.0177,1.6194,1632.0,2171.0
+ev_reinhart2025_biber_f_08_third_person_pronouns,figure6,Third-person pronouns,count,per_million_words,1592,1588,7806736.0,8048231.0,9596.97,9171.46,0.955662,0.921814,0.991722,74921.0,73814.0
+ev_reinhart2025_biber_f_09_pronoun_it,figure6,"The pronoun ""it""",count,per_million_words,1592,1588,7806736.0,8048231.0,4706.7,4873.99,1.03554,0.997008,1.07765,36744.0,39227.0
+ev_reinhart2025_biber_f_10_demonstrative_pronoun,figure6,Demonstrative pronouns,count,per_million_words,1592,1588,7806736.0,8048231.0,2231.28,2163.33,0.969549,0.930937,1.01225,17419.0,17411.0
+ev_reinhart2025_biber_f_11_indefinite_pronouns,figure6,Indefinite pronouns,count,per_million_words,1592,1588,7806736.0,8048231.0,259.263,236.449,0.912005,0.79916,1.04518,2024.0,1903.0
+ev_reinhart2025_biber_f_12_proverb_do,figure6,"""Do"" standing for another verb",count,per_million_words,1592,1588,7806736.0,8048231.0,613.573,561.241,0.91471,0.851172,0.985041,4790.0,4517.0
+ev_reinhart2025_biber_f_13_wh_question,figure6,Questions with a wh-word,count,per_million_words,1592,1588,7806736.0,8048231.0,726.296,718.046,0.988641,0.935183,1.04703,5670.0,5779.0
+ev_reinhart2025_biber_f_15_gerunds,figure6,Gerunds,count,per_million_words,1592,1588,7806736.0,8048231.0,7839.38,8085.5,1.0314,0.990421,1.07682,61200.0,65074.0
+ev_reinhart2025_biber_f_16_other_nouns,figure6,Nouns,count,per_million_words,1592,1588,7806736.0,8048231.0,309106.0,314166.0,1.01637,1.00857,1.02457,2413110.0,2528480.0
+ev_reinhart2025_biber_f_18_by_passives,figure6,"Passives with ""by""",count,per_million_words,1592,1588,7806736.0,8048231.0,1292.73,1165.85,0.901848,0.863967,0.943011,10092.0,9383.0
+ev_reinhart2025_biber_f_19_be_main_verb,figure6,"""Be"" as the main verb",count,per_million_words,1592,1588,7806736.0,8048231.0,15424.8,13414.1,0.869649,0.847322,0.890971,120417.0,107960.0
+ev_reinhart2025_biber_f_20_existential_there,figure6,"""There is"" and ""there are""",count,per_million_words,1592,1588,7806736.0,8048231.0,810.326,653.187,0.806079,0.751393,0.865121,6326.0,5257.0
+ev_reinhart2025_biber_f_21_that_verb_comp,figure6,"""That"" clauses after a verb",count,per_million_words,1592,1588,7806736.0,8048231.0,6481.71,6168.56,0.951687,0.919879,0.984083,50601.0,49646.0
+ev_reinhart2025_biber_f_22_that_adj_comp,figure6,"""That"" clauses after an adjective",count,per_million_words,1592,1588,7806736.0,8048231.0,424.505,344.548,0.811646,0.751352,0.877378,3314.0,2773.0
+ev_reinhart2025_biber_f_23_wh_clause,figure6,Clauses with a wh-word,count,per_million_words,1592,1588,7806736.0,8048231.0,1971.12,2422.4,1.22894,1.17612,1.2871,15388.0,19496.0
+ev_reinhart2025_biber_f_24_infinitives,figure6,Infinitives,count,per_million_words,1592,1588,7806736.0,8048231.0,16064.2,15034.9,0.935923,0.917683,0.955772,125409.0,121004.0
+ev_reinhart2025_biber_f_26_past_participle,figure6,Clauses with a past participle,count,per_million_words,1592,1588,7806736.0,8048231.0,227.752,259.56,1.13966,1.05983,1.22897,1778.0,2089.0
+ev_reinhart2025_biber_f_27_past_participle_whiz,figure6,Past participle after a noun,count,per_million_words,1592,1588,7806736.0,8048231.0,2929.52,2882.62,0.98399,0.949368,1.01878,22870.0,23200.0
+ev_reinhart2025_biber_f_28_present_participle_whiz,figure6,Present participle after a noun,count,per_million_words,1592,1588,7806736.0,8048231.0,1957.28,2033.74,1.03906,0.997877,1.0803,15280.0,16368.0
+ev_reinhart2025_biber_f_29_that_subj,figure6,"""That"" relative clauses on a subject",count,per_million_words,1592,1588,7806736.0,8048231.0,4333.95,4209.37,0.971255,0.93748,1.00379,33834.0,33878.0
+ev_reinhart2025_biber_f_30_that_obj,figure6,"""That"" relative clauses on an object",count,per_million_words,1592,1588,7806736.0,8048231.0,429.757,385.054,0.89598,0.829162,0.968907,3355.0,3099.0
+ev_reinhart2025_biber_f_31_wh_subj,figure6,Wh-relative clauses on a subject,count,per_million_words,1592,1588,7806736.0,8048231.0,1173.22,1037.25,0.884104,0.825562,0.945585,9159.0,8348.0
+ev_reinhart2025_biber_f_32_wh_obj,figure6,Wh-relative clauses on an object,count,per_million_words,1592,1588,7806736.0,8048231.0,24.8503,20.2529,0.814995,0.646462,1.03375,194.0,163.0
+ev_reinhart2025_biber_f_33_pied_piping,figure6,"Relative clauses after a preposition (""in which"")",count,per_million_words,1592,1588,7806736.0,8048231.0,1146.7,1062.97,0.926977,0.877503,0.978878,8952.0,8555.0
+ev_reinhart2025_biber_f_34_sentence_relatives,figure6,"""Which"" referring to a whole clause",count,per_million_words,1592,1588,7806736.0,8048231.0,1715.06,1756.29,1.02404,0.982675,1.06926,13389.0,14135.0
+ev_reinhart2025_biber_f_35_because,figure6,"""Because""",count,per_million_words,1592,1588,7806736.0,8048231.0,1290.42,1156.78,0.896431,0.846374,0.948308,10074.0,9310.0
+ev_reinhart2025_biber_f_36_though,figure6,"""Though"" and ""although""",count,per_million_words,1592,1588,7806736.0,8048231.0,826.081,731.589,0.885614,0.833531,0.934569,6449.0,5888.0
+ev_reinhart2025_biber_f_37_if,figure6,"""If"" and ""unless""",count,per_million_words,1592,1588,7806736.0,8048231.0,1326.42,1139.13,0.858803,0.804132,0.910494,10355.0,9168.0
+ev_reinhart2025_biber_f_38_other_adv_sub,figure6,Other adverbial clauses,count,per_million_words,1592,1588,7806736.0,8048231.0,5440.81,5798.67,1.06577,1.04089,1.09211,42475.0,46669.0
+ev_reinhart2025_biber_f_39_prepositions,figure6,Prepositions,count,per_million_words,1592,1588,7806736.0,8048231.0,118551.0,115735.0,0.976252,0.968984,0.984019,925493.0,931464.0
+ev_reinhart2025_biber_f_40_adj_attr,figure6,Adjectives before a noun,count,per_million_words,1592,1588,7806736.0,8048231.0,76800.7,79077.4,1.02964,1.01518,1.04477,599563.0,636433.0
+ev_reinhart2025_biber_f_41_adj_pred,figure6,Adjectives after a verb,count,per_million_words,1592,1588,7806736.0,8048231.0,5904.77,5265.5,0.891737,0.865816,0.916899,46097.0,42378.0
+ev_reinhart2025_biber_f_42_adverbs,figure6,Adverbs,count,per_million_words,1592,1588,7806736.0,8048231.0,53933.7,55238.7,1.0242,1.01059,1.03865,421046.0,444574.0
+ev_reinhart2025_biber_f_44_mean_word_length,figure6,Mean word length,stat,mean,1592,1588,7806736.0,8048231.0,5.54081,5.63886,1.0177,1.01442,1.02103,,
+ev_reinhart2025_biber_f_45_conjuncts,figure6,"Linking adverbs (""however"", ""therefore"")",count,per_million_words,1592,1588,7806736.0,8048231.0,12715.6,12077.7,0.949835,0.927364,0.974284,99267.0,97204.0
+ev_reinhart2025_biber_f_46_downtoners,figure6,"Downtoners (""slightly"", ""somewhat"")",count,per_million_words,1592,1588,7806736.0,8048231.0,1425.18,1403.54,0.984815,0.940777,1.02848,11126.0,11296.0
+ev_reinhart2025_biber_f_47_hedges,figure6,"Hedges (""maybe"", ""sort of"")",count,per_million_words,1592,1588,7806736.0,8048231.0,90.1785,65.6045,0.727496,0.619054,0.844385,704.0,528.0
+ev_reinhart2025_biber_f_48_amplifiers,figure6,"Amplifiers (""very"", ""completely"")",count,per_million_words,1592,1588,7806736.0,8048231.0,886.67,821.795,0.926833,0.871363,0.981038,6922.0,6614.0
+ev_reinhart2025_biber_f_49_emphatics,figure6,"Emphatics (""really"", ""for sure"")",count,per_million_words,1592,1588,7806736.0,8048231.0,6274.97,5954.48,0.948926,0.918325,0.981457,48987.0,47923.0
+ev_reinhart2025_biber_f_50_discourse_particles,figure6,"Discourse particles (""well"", ""now"")",count,per_million_words,1592,1588,7806736.0,8048231.0,30.1022,32.5537,1.08144,0.876712,1.33342,235.0,262.0
+ev_reinhart2025_biber_f_51_demonstratives,figure6,Demonstratives before a noun,count,per_million_words,1592,1588,7806736.0,8048231.0,8413.12,8917.24,1.05992,1.03574,1.08564,65679.0,71768.0
+ev_reinhart2025_biber_f_53_modal_necessity,figure6,"Modals of necessity (""must"", ""should"")",count,per_million_words,1592,1588,7806736.0,8048231.0,1586.58,1558.11,0.982054,0.923442,1.04055,12386.0,12540.0
+ev_reinhart2025_biber_f_54_modal_predictive,figure6,"Modals of prediction (""will"", ""would"")",count,per_million_words,1592,1588,7806736.0,8048231.0,2512.96,1997.58,0.794913,0.751822,0.84125,19618.0,16077.0
+ev_reinhart2025_biber_f_55_verb_public,figure6,"Verbs of saying (""argue"", ""state"")",count,per_million_words,1592,1588,7806736.0,8048231.0,4626.65,4829.63,1.04387,1.0062,1.08096,36119.0,38870.0
+ev_reinhart2025_biber_f_56_verb_private,figure6,"Verbs of thinking (""believe"", ""know"")",count,per_million_words,1592,1588,7806736.0,8048231.0,15079.2,15233.4,1.01023,0.985768,1.03327,117719.0,122602.0
+ev_reinhart2025_biber_f_57_verb_suasive,figure6,"Verbs of urging (""recommend"", ""propose"")",count,per_million_words,1592,1588,7806736.0,8048231.0,5071.26,5075.28,1.00079,0.970582,1.03269,39590.0,40847.0
+ev_reinhart2025_biber_f_58_verb_seem,figure6,"""Seem"" and ""appear""",count,per_million_words,1592,1588,7806736.0,8048231.0,468.698,435.375,0.928904,0.844067,1.0211,3659.0,3504.0
+ev_reinhart2025_biber_f_59_contractions,figure6,Contractions,count,per_million_words,1592,1588,7806736.0,8048231.0,12.2971,20.0044,1.62676,0.863401,3.07122,96.0,161.0
+ev_reinhart2025_biber_f_61_stranded_preposition,figure6,Preposition at the end of a clause,count,per_million_words,1592,1588,7806736.0,8048231.0,414.642,395.615,0.954112,0.878556,1.03494,3237.0,3184.0
+ev_reinhart2025_biber_f_62_split_infinitive,figure6,Split infinitives,count,per_million_words,1592,1588,7806736.0,8048231.0,494.957,476.875,0.963467,0.904159,1.02583,3864.0,3838.0
+ev_reinhart2025_biber_f_63_split_auxiliary,figure6,Adverb between an auxiliary and its verb,count,per_million_words,1592,1588,7806736.0,8048231.0,3769.69,3822.45,1.014,0.987124,1.0443,29429.0,30764.0
+ev_reinhart2025_biber_f_64_phrasal_coordination,figure6,"""And"" joining words or phrases",count,per_million_words,1592,1588,7806736.0,8048231.0,11058.8,11569.1,1.04615,1.01296,1.07616,86333.0,93111.0
+ev_reinhart2025_biber_f_65_clausal_coordination,figure6,"""And"" joining clauses",count,per_million_words,1592,1588,7806736.0,8048231.0,3811.32,3752.75,0.984632,0.955384,1.01643,29754.0,30203.0
+ev_reinhart2025_biber_f_66_neg_synthetic,figure6,"Negation with ""no"" or ""neither""",count,per_million_words,1592,1588,7806736.0,8048231.0,406.188,399.591,0.983759,0.875823,1.1032,3171.0,3216.0
+ev_reinhart2025_biber_f_67_neg_analytic,figure6,"Negation with ""not""",count,per_million_words,1592,1588,7806736.0,8048231.0,3822.34,3645.89,0.953838,0.919813,0.988126,29840.0,29343.0
+common_ai_words,famous,"The 24 words of the list of AI words, counted together: Additionally at the start of a sentence, ""commendable"", ""comprehensive"", ""crucial"", ""delve"", ""enhance"", ""foster"", ""garner"", ""interplay"", ""intricate"" and ""intricacies"", ""invaluable"", ""landscape"" for a field or market, ""meticulous"", ""multifaceted"", ""notably"", ""noteworthy"", ""nuanced"", ""pivotal"", ""realm"", ""seamless"", ""showcase"", ""tapestry"", ""testament"", ""underscore""",count_per_1000,per_thousand_words,1592,1588,7806736.0,8048231.0,1.33449,1.93446,1.44959,1.35665,1.54624,10418.0,15569.0
+w_delve,famous,"The word ""delve""",count,per_million_words,1592,1588,7806736.0,8048231.0,12.2971,20.9984,1.70759,1.31081,2.26879,96.0,169.0
+w_underscore,famous,"The word ""underscore"" (word list)",count,per_million_words,1592,1588,7806736.0,8048231.0,39.0688,95.4247,2.44248,2.04961,2.94237,305.0,768.0
+w_pivotal,famous,"The word ""pivotal""",count,per_million_words,1592,1588,7806736.0,8048231.0,14.0904,28.205,2.00171,1.50542,2.72663,110.0,227.0
+w_crucial,famous,"The word ""crucial""",count,per_million_words,1592,1588,7806736.0,8048231.0,76.7286,156.805,2.04363,1.79213,2.35065,599.0,1262.0
+w_intricate,famous,"The words ""intricate"" and ""intricacies""",count,per_million_words,1592,1588,7806736.0,8048231.0,6.66091,13.4191,2.0146,1.36393,3.05305,52.0,108.0
+w_showcase,famous,"The verb ""showcase""",count,per_million_words,1592,1588,7806736.0,8048231.0,14.4747,38.145,2.63529,1.89885,3.80914,113.0,307.0
+w_additionally,famous,Additionally at the start of a sentence,count,per_million_words,1592,1588,7806736.0,8048231.0,75.5758,167.863,2.22112,1.90996,2.61953,590.0,1351.0
+em_dash_closed,other,"Em dash, closed",count,per_million_words,1592,1588,7806736.0,8048231.0,1124.41,1285.5,1.14326,1.04921,1.25536,8778.0,10346.0
+em_dash_spaced,other,"Em dash, spaced",count,per_million_words,1592,1588,7806736.0,8048231.0,7.30139,13.1706,1.80385,0.703496,4.3977,57.0,106.0
+en_dash_spaced,other,En dash used as a dash,count,per_million_words,1592,1588,7806736.0,8048231.0,130.913,96.7915,0.739359,0.530021,1.01715,1022.0,779.0
+double_hyphen,other,Double hyphen used as a dash,count,per_million_words,1592,1588,7806736.0,8048231.0,2.56189,0.745505,0.290998,0.0301078,1.39639,20.0,6.0
+en_dash_range,other,En dash in a range of numbers,count,per_million_words,1592,1588,7806736.0,8048231.0,124.764,128.103,1.02676,0.877154,1.199,974.0,1031.0
+w_meticulous,other,"The word ""meticulous""",count,per_million_words,1592,1588,7806736.0,8048231.0,1.53713,2.73352,1.77832,0.803624,5.28818,12.0,22.0
+w_commendable,other,"The word ""commendable""",count,per_million_words,1592,1588,7806736.0,8048231.0,0.768567,0.497004,0.646663,0.0962002,3.206,6.0,4.0
+w_realm,other,"The word ""realm""",count,per_million_words,1592,1588,7806736.0,8048231.0,21.648,21.7439,1.00443,0.713284,1.43663,169.0,175.0
+w_notably,other,"The word ""notably""",count,per_million_words,1592,1588,7806736.0,8048231.0,76.4724,107.974,1.41193,1.22648,1.63363,597.0,869.0
+w_tapestry,other,"The word ""tapestry""",count,per_million_words,1592,1588,7806736.0,8048231.0,0.768567,1.11826,1.45499,0.439454,8.87841,6.0,9.0
+w_landscape,other,"The word ""landscape"" for a field or market",count,per_million_words,1592,1588,7806736.0,8048231.0,15.2432,20.0044,1.31234,0.938343,1.89463,119.0,161.0
+w_enhance,other,"The word ""enhance""",count,per_million_words,1592,1588,7806736.0,8048231.0,605.759,702.266,1.15932,1.02758,1.30131,4729.0,5652.0
+w_foster,other,"The word ""foster""",count,per_million_words,1592,1588,7806736.0,8048231.0,95.0461,187.743,1.97528,1.66434,2.37372,742.0,1511.0
+w_comprehensive,other,"The word ""comprehensive""",count,per_million_words,1592,1588,7806736.0,8048231.0,102.219,125.742,1.23012,1.06643,1.42792,798.0,1012.0
+w_nuanced,other,"The word ""nuanced""",count,per_million_words,1592,1588,7806736.0,8048231.0,59.8201,97.537,1.6305,1.39411,1.89251,467.0,785.0
+w_multifaceted,other,"The word ""multifaceted""",count,per_million_words,1592,1588,7806736.0,8048231.0,15.1152,23.8562,1.5783,1.13325,2.2549,118.0,192.0
+w_noteworthy,other,"The word ""noteworthy""",count,per_million_words,1592,1588,7806736.0,8048231.0,15.7556,16.1526,1.0252,0.782728,1.3433,123.0,130.0
+w_invaluable,other,"The word ""invaluable""",count,per_million_words,1592,1588,7806736.0,8048231.0,2.68998,3.23052,1.20094,0.65892,2.39444,21.0,26.0
+w_garner,other,"The word ""garner""",count,per_million_words,1592,1588,7806736.0,8048231.0,19.9827,24.3532,1.21871,0.918011,1.62859,156.0,196.0
+w_testament,other,"The word ""testament""",count,per_million_words,1592,1588,7806736.0,8048231.0,0.896662,1.73951,1.93999,0.751557,6.7338,7.0,14.0
+w_interplay,other,"The word ""interplay""",count,per_million_words,1592,1588,7806736.0,8048231.0,48.6759,63.6165,1.30694,1.0498,1.61121,380.0,512.0
+w_seamless,other,"The word ""seamless""",count,per_million_words,1592,1588,7806736.0,8048231.0,13.1937,13.2948,1.00766,0.659733,1.53888,103.0,107.0
+wl_kobak_rare,other,Kobak and colleagues' 291 rare style words,count,per_million_words,1592,1588,7806736.0,8048231.0,5569.55,7582.04,1.36134,1.31384,1.41032,43480.0,61022.0
+wl_kobak_common,other,Kobak and colleagues' 10 common style words,count,per_million_words,1592,1588,7806736.0,8048231.0,2666.42,3581.91,1.34334,1.28089,1.40591,20816.0,28828.0
+p_worth_noting,other,"""It is worth noting"" and ""it is important to note""",count,per_million_words,1592,1588,7806736.0,8048231.0,33.8169,30.3172,0.89651,0.732877,1.10102,264.0,244.0
+p_plays_role,other,"""Plays a crucial role"" and its variants",count,per_million_words,1592,1588,7806736.0,8048231.0,75.8319,87.8454,1.15842,1.0054,1.33016,592.0,707.0
+p_shed_light,other,"""Shed light on""",count,per_million_words,1592,1588,7806736.0,8048231.0,85.6952,84.3664,0.984493,0.853692,1.13418,669.0,679.0
+p_pave_way,other,"""Pave the way""",count,per_million_words,1592,1588,7806736.0,8048231.0,4.86759,8.32481,1.71025,1.11214,2.70728,38.0,67.0
+p_insights,other,"""Valuable insights"" and ""insights into""",count,per_million_words,1592,1588,7806736.0,8048231.0,231.467,306.651,1.32482,1.21473,1.44912,1807.0,2468.0
+p_realm_of,other,"""In the realm of"" and ""in the landscape of""",count,per_million_words,1592,1588,7806736.0,8048231.0,29.0775,23.3592,0.803343,0.617543,1.05565,227.0,188.0
+p_navigate,other,"""Navigate the complexities""",count,per_million_words,1592,1588,7806736.0,8048231.0,0.256189,2.11227,8.24495,2.58433,22.5149,2.0,17.0
+p_ever_evolving,other,"""Ever-evolving"" and ""rapidly evolving""",count,per_million_words,1592,1588,7806736.0,8048231.0,32.6641,30.0687,0.920543,0.718144,1.1628,255.0,242.0
+p_serves_as,other,"""Serves as"" and ""stands as"" in place of ""is""",count,per_million_words,1592,1588,7806736.0,8048231.0,149.358,184.14,1.23287,1.09387,1.36956,1166.0,1482.0
+p_underscores_importance,other,"""Highlights the importance of"" and ""underscores the importance of""",count,per_million_words,1592,1588,7806736.0,8048231.0,63.5349,88.5909,1.39437,1.21055,1.61137,496.0,713.0
+p_in_conclusion,other,"""In conclusion"", ""In summary"" or ""Overall"" at the start of a sentence",count,per_million_words,1592,1588,7806736.0,8048231.0,163.449,160.905,0.984438,0.891901,1.09138,1276.0,1295.0
+p_moreover,other,"""Moreover"" or ""Furthermore"" at the start of a sentence",count,per_million_words,1592,1588,7806736.0,8048231.0,597.048,548.941,0.919424,0.861857,0.987968,4661.0,4418.0
+p_chatbot,other,Text of a chatbot left in the article,count,per_million_words,1592,1588,7806736.0,8048231.0,0.128095,0.372753,2.90998,0.0,5.82743,1.0,3.0
+s_rhetorical_q,other,Question followed by its own answer,count,per_million_words,1592,1588,7806736.0,8048231.0,0.512378,0.497004,0.969994,0.144741,4.92416,4.0,4.0
+s_hedge_stack,other,Several qualifiers in a row,count,per_million_words,1592,1588,7806736.0,8048231.0,28.8213,26.9624,0.935505,0.752844,1.15814,225.0,217.0
+s_filler,other,Filler phrases,count,per_million_words,1592,1588,7806736.0,8048231.0,112.339,59.8889,0.53311,0.449213,0.626176,877.0,482.0
+s_hyphen_pairs,other,Hyphenated word pairs,count,per_million_words,1592,1588,7806736.0,8048231.0,1651.65,1862.65,1.12775,1.01045,1.26248,12894.0,14991.0
+g_nominalization,other,Nominalizations,count,per_million_words,1592,1588,7806736.0,8048231.0,47844.5,51575.7,1.07799,1.05412,1.1026,373509.0,415093.0
+g_agentless_passive,other,Passive with no agent,count,per_million_words,1592,1588,7806736.0,8048231.0,7422.44,7029.62,0.947077,0.916181,0.977658,57945.0,56576.0
+g_present_participle_clause,other,Present participial clauses (parser),count,per_million_words,1592,1588,7806736.0,8048231.0,2087.3,3083.16,1.47711,1.42079,1.53606,16295.0,24814.0
+g_that_deletion,other,"""That"" left out before a clause",count,per_million_words,1592,1588,7806736.0,8048231.0,140.007,157.053,1.12175,0.998153,1.25652,1093.0,1264.0
+g_denominal_verb,other,A noun used as a verb,count,per_million_words,1592,1588,7806736.0,8048231.0,1846.99,2163.21,1.1712,1.11566,1.23156,14419.0,17410.0
+g_dependency_length,other,Distance between words that belong together,count,per_million_words,1592,1588,7806736.0,8048231.0,492840.0,511396.0,1.03765,1.01881,1.0552,3847470.0,4115840.0
+g_unattested_bigrams,other,Word pairs not found in Wikipedia,count,per_million_words,1592,1588,7806736.0,8048231.0,153707.0,168330.0,1.09514,1.07792,1.11048,1199950.0,1354760.0
+g_unattested_bigrams_share,other,"Word pairs not found in Wikipedia, per 1,000 pairs",stat,mean,1592,1588,7806736.0,8048231.0,184.181,203.493,1.10485,1.08554,1.12154,,
+pl_agency,other,An abstraction as the subject of a person's verb (pattern),count,per_million_words,1592,1588,7806736.0,8048231.0,118.616,124.251,1.04751,0.924649,1.19082,926.0,1000.0
+pl_link,other,"Vague ""link"" between two things",count,per_million_words,1592,1588,7806736.0,8048231.0,188.299,173.082,0.919185,0.795227,1.05819,1470.0,1393.0
+pl_matters,other,"The word ""matters""",count,per_million_words,1592,1588,7806736.0,8048231.0,59.8201,75.1718,1.25663,1.05384,1.50794,467.0,605.0
+pl_denial,other,Praise by denying what nobody said,count,per_million_words,1592,1588,7806736.0,8048231.0,255.933,309.261,1.20837,1.11204,1.3151,1998.0,2489.0
+pl_objection,other,Answer to an objection nobody raised,count,per_million_words,1592,1588,7806736.0,8048231.0,27.4122,26.3412,0.960929,0.765005,1.20865,214.0,212.0
+pl_announce,other,Announcement before a colon (pattern),count,per_million_words,1592,1588,7806736.0,8048231.0,10.1195,16.2769,1.60847,1.1892,2.23148,79.0,131.0
+c_with_being,other,"""With X being Y""",count,per_million_words,1592,1588,7806736.0,8048231.0,25.6189,18.5134,0.722646,0.562984,0.915602,200.0,149.0
+c_according_to,other,"""According to"" and ""as X states""",count,per_million_words,1592,1588,7806736.0,8048231.0,110.033,87.5969,0.796095,0.69396,0.90792,859.0,705.0
+c_eg_ie,other,e.g. and i.e.,count,per_million_words,1592,1588,7806736.0,8048231.0,4020.63,3889.67,0.967429,0.922414,1.0166,31388.0,31305.0
+c_there_was,other,Claim stated as a state of affairs,count,per_million_words,1592,1588,7806736.0,8048231.0,37.916,24.8502,0.655401,0.540749,0.801643,296.0,200.0
+c_hedge,other,"Hedges (""may"", ""might"")",count,per_million_words,1592,1588,7806736.0,8048231.0,4514.05,4334.74,0.960278,0.917911,1.0075,35240.0,34887.0
+ev_juzek2025b_lhf_nuance,other,"The verb ""nuance"" (parser)",count,per_million_words,1592,1588,7806736.0,8048231.0,3.45855,4.22453,1.22147,0.73267,2.19935,27.0,34.0
+ev_juzek2025b_lhf_firstly,other,"The adverb ""firstly"" (parser)",count,per_million_words,1592,1588,7806736.0,8048231.0,3.45855,5.34279,1.54481,0.582185,5.44922,27.0,43.0
+ev_juzek2025b_lhf_reliance,other,"The noun ""reliance"" (parser)",count,per_million_words,1592,1588,7806736.0,8048231.0,45.3455,66.5985,1.46869,1.11635,1.92107,354.0,536.0
+ev_juzek2025b_lhf_generalizability,other,"The noun ""generalizability"" (parser)",count,per_million_words,1592,1588,7806736.0,8048231.0,51.494,57.9009,1.12442,0.876975,1.42981,402.0,466.0
+ev_juzek2025b_lhf_underscore,other,"The verb ""underscore"" (parser)",count,per_million_words,1592,1588,7806736.0,8048231.0,39.0688,94.1822,2.41067,2.0117,2.90363,305.0,758.0
+ev_juzek2025b_lhf_secondly,other,"The adverb ""secondly"" (parser)",count,per_million_words,1592,1588,7806736.0,8048231.0,4.86759,5.46704,1.12315,0.489674,3.00108,38.0,44.0
+ev_juzek2025b_lhf_necessitate,other,"The verb ""necessitate"" (parser)",count,per_million_words,1592,1588,7806736.0,8048231.0,9.60709,17.1466,1.78479,1.30499,2.50182,75.0,138.0
+ev_herbold2023_clause_complexity,other,Dependent clauses per sentence,count,per_million_words,1592,1588,7806736.0,8048231.0,95325.8,97105.3,1.01867,1.00834,1.02935,744183.0,781526.0
+ev_munoz2024_aux,other,Auxiliary verbs,count,per_million_words,1592,1588,7806736.0,8048231.0,43605.7,40376.0,0.925933,0.909618,0.941275,340418.0,324955.0
+ev_munoz2024_pron,other,Pronouns,count,per_million_words,1592,1588,7806736.0,8048231.0,40900.3,40274.1,0.984688,0.967999,1.00174,319298.0,324135.0
+ev_munoz2024_adj,other,Adjectives,count,per_million_words,1592,1588,7806736.0,8048231.0,102572.0,104191.0,1.01579,1.00409,1.02803,800749.0,838552.0
+ev_munoz2024_noun,other,Nouns (Muñoz and colleagues' count),count,per_million_words,1592,1588,7806736.0,8048231.0,305162.0,309844.0,1.01534,1.00796,1.02283,2382320.0,2493700.0
+ev_galpin2025_important_decline,other,"""Important"" falling while ""crucial"" and its synonyms rise",count,per_million_words,1592,1588,7806736.0,8048231.0,1121.21,903.056,0.805429,0.761504,0.850193,8753.0,7268.0

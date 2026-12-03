@@ -1,0 +1,436 @@
+file,column,type
+results_numbers.csv,key,text
+results_numbers.csv,value,text
+results_numbers.csv,type,text
+census_by_journal.csv,Year,text
+census_by_journal.csv,JCR,int
+census_by_journal.csv,JCP,int
+census_by_journal.csv,JMR,int
+census_by_journal.csv,JM,int
+census_by_journal.csv,Marketing Science,int
+census_by_journal.csv,JAMS,int
+census_by_journal.csv,IJRM,int
+census_by_journal.csv,Total,int
+web_appendix_table_i7.csv,Study,text
+web_appendix_table_i7.csv,Texts and detector,text
+web_appendix_table_i7.csv,Measure,text
+web_appendix_table_i7.csv,Their number (percent),text
+web_appendix_table_i7.csv,"Ours, 2019 to 2022",text
+web_appendix_table_i7.csv,"Ours, 2024",text
+web_appendix_table_i7.csv,"Ours, 2025",text
+web_appendix_table_i7.csv,"Ours, 2026",text
+web_appendix_table_i7.csv,"Ours, from 2023 (pooled)",text
+web_appendix_table_i7_numbers.csv,key,text
+web_appendix_table_i7_numbers.csv,value,text
+web_appendix_table_i7_numbers.csv,type,text
+web_appendix_table_i7_note.csv,key,text
+web_appendix_table_i7_note.csv,value,text
+web_appendix_table_i7_note.csv,type,text
+web_appendix_table_A1.csv,Step,text
+web_appendix_table_A1.csv,JCR,int
+web_appendix_table_A1.csv,JCP,int
+web_appendix_table_A1.csv,JMR,int
+web_appendix_table_A1.csv,JM,int
+web_appendix_table_A1.csv,Marketing Science,int
+web_appendix_table_A1.csv,JAMS,int
+web_appendix_table_A1.csv,IJRM,int
+web_appendix_table_A1.csv,All,int
+web_appendix_table_A1_title_and_note.csv,key,text
+web_appendix_table_A1_title_and_note.csv,value,text
+web_appendix_table_A1_title_and_note.csv,type,text
+web_appendix_table_A2.csv,Journal,text
+web_appendix_table_A2.csv,2019,int
+web_appendix_table_A2.csv,2020,int
+web_appendix_table_A2.csv,2021,int
+web_appendix_table_A2.csv,2022,int
+web_appendix_table_A2.csv,2023,int
+web_appendix_table_A2.csv,2024,int
+web_appendix_table_A2.csv,2025,int
+web_appendix_table_A2.csv,2026,int
+web_appendix_table_A2.csv,All,int
+web_appendix_table_A2_title_and_note.csv,key,text
+web_appendix_table_A2_title_and_note.csv,value,text
+web_appendix_table_A2_title_and_note.csv,type,text
+web_appendix_table_A3.csv,Journal,text
+web_appendix_table_A3.csv,Research articles,int
+web_appendix_table_A3.csv,Publisher's PDF or XML,int
+web_appendix_table_A3.csv,Repository or author copy,int
+web_appendix_table_A3.csv,Other or unclear source,int
+web_appendix_table_A3.csv,No full text,int
+web_appendix_table_A3_title_and_note.csv,key,text
+web_appendix_table_A3_title_and_note.csv,value,text
+web_appendix_table_A3_title_and_note.csv,type,text
+web_appendix_table_A5.csv,Journal,text
+web_appendix_table_A5.csv,Year,int
+web_appendix_table_A5.csv,Research articles,int
+web_appendix_table_A5.csv,Received or submitted,int
+web_appendix_table_A5.csv,Revised,int
+web_appendix_table_A5.csv,Accepted,int
+web_appendix_table_A5.csv,Online date printed in the article,int
+web_appendix_table_A5_title_and_note.csv,key,text
+web_appendix_table_A5_title_and_note.csv,value,text
+web_appendix_table_A5_title_and_note.csv,type,text
+web_appendix_table_A4.csv,Journal,text
+web_appendix_table_A4.csv,Articles,text
+web_appendix_table_A4.csv,2019,int
+web_appendix_table_A4.csv,2020,int
+web_appendix_table_A4.csv,2021,int
+web_appendix_table_A4.csv,2022,int
+web_appendix_table_A4.csv,2023,int
+web_appendix_table_A4.csv,2024,int
+web_appendix_table_A4.csv,2025,int
+web_appendix_table_A4.csv,2026,int
+web_appendix_table_A4.csv,All,int
+web_appendix_table_A4_title_and_note.csv,key,text
+web_appendix_table_A4_title_and_note.csv,value,text
+web_appendix_table_A4_title_and_note.csv,type,text
+web_appendix_table_B1.csv,Journal,text
+web_appendix_table_B1.csv,Full text obtained,int
+web_appendix_table_B1.csv,"Abstract, introduction and background passed",int
+web_appendix_table_B1.csv,General discussion passed,int
+web_appendix_table_B1.csv,Both parts passed,int
+web_appendix_table_B1_title_and_note.csv,key,text
+web_appendix_table_B1_title_and_note.csv,value,text
+web_appendix_table_B1_title_and_note.csv,type,text
+web_appendix_table_C1.csv,Journal,text
+web_appendix_table_C1.csv,Year,text
+web_appendix_table_C1.csv,Part,text
+web_appendix_table_C1.csv,Texts,int
+web_appendix_table_C1.csv,Any AI-generated passage (%),text
+web_appendix_table_C1.csv,Any AI-assisted passage (%),text
+web_appendix_table_C1.csv,Words AI-generated (mean %),text
+web_appendix_table_C1.csv,Words AI-assisted (mean %),text
+web_appendix_table_C1_title_and_note.csv,key,text
+web_appendix_table_C1_title_and_note.csv,value,text
+web_appendix_table_C1_title_and_note.csv,type,text
+web_appendix_table_C2.csv,Passage score of at least,float
+web_appendix_table_C2.csv,Articles,text
+web_appendix_table_C2.csv,Texts,int
+web_appendix_table_C2.csv,Texts with such a passage (%),text
+web_appendix_table_C2_title_and_note.csv,key,text
+web_appendix_table_C2_title_and_note.csv,value,text
+web_appendix_table_C2_title_and_note.csv,type,text
+web_appendix_table_C3.csv,Period,text
+web_appendix_table_C3.csv,Articles,int
+web_appendix_table_C3.csv,AI-generated: labelled,text
+web_appendix_table_C3.csv,AI-generated: expected,text
+web_appendix_table_C3.csv,AI-assisted: labelled,text
+web_appendix_table_C3.csv,AI-assisted: expected,text
+web_appendix_table_C3.csv,"AI-generated: labelled, abstract to conceptual background",text
+web_appendix_table_C3_title_and_note.csv,key,text
+web_appendix_table_C3_title_and_note.csv,value,text
+web_appendix_table_C3_title_and_note.csv,type,text
+web_appendix_table_C4.csv,Period,text
+web_appendix_table_C4.csv,Texts,int
+web_appendix_table_C4.csv,Over 20% AI-generated,text
+web_appendix_table_C4.csv,Over 50% AI-generated,text
+web_appendix_table_C4.csv,Score under 15%,text
+web_appendix_table_C4.csv,Score 15% to 30%,text
+web_appendix_table_C4.csv,Score 30% to 70%,text
+web_appendix_table_C4.csv,Score 70% or more,text
+web_appendix_table_C4_title_and_note.csv,key,text
+web_appendix_table_C4_title_and_note.csv,value,text
+web_appendix_table_C4_title_and_note.csv,type,text
+web_appendix_table_C5.csv,Period,text
+web_appendix_table_C5.csv,Passages,int
+web_appendix_table_C5.csv,Passages flagged as humanized,text
+web_appendix_table_C5.csv,Words in such passages,text
+web_appendix_table_C5_title_and_note.csv,key,text
+web_appendix_table_C5_title_and_note.csv,value,text
+web_appendix_table_C5_title_and_note.csv,type,text
+web_appendix_table_C6.csv,Articles,text
+web_appendix_table_C6.csv,Part,text
+web_appendix_table_C6.csv,Words,text
+web_appendix_table_C6.csv,Texts,int
+web_appendix_table_C6.csv,Opening third,text
+web_appendix_table_C6.csv,Middle third,text
+web_appendix_table_C6.csv,Closing third,text
+web_appendix_table_C6_title_and_note.csv,key,text
+web_appendix_table_C6_title_and_note.csv,value,text
+web_appendix_table_C6_title_and_note.csv,type,text
+web_appendix_table_C7.csv,Period,text
+web_appendix_table_C7.csv,Articles in the census,int
+web_appendix_table_C7.csv,Articles scored,int
+web_appendix_table_C7.csv,"Articles scored, sentences and paragraphs",int
+web_appendix_table_C7.csv,Words labeled as AI-generated,text
+web_appendix_table_C7.csv,Words labeled as AI-assisted,text
+web_appendix_table_C7.csv,Sentences labeled as AI-generated,text
+web_appendix_table_C7.csv,Sentences labeled as AI-assisted,text
+web_appendix_table_C7.csv,Paragraphs with an AI-generated sentence,text
+web_appendix_table_C7.csv,Paragraphs with mostly AI-generated sentences,text
+web_appendix_table_C7.csv,Articles with an AI-generated passage,text
+web_appendix_table_C7.csv,Articles with an AI-generated or AI-assisted passage,text
+web_appendix_table_C7_title_and_note.csv,key,text
+web_appendix_table_C7_title_and_note.csv,value,text
+web_appendix_table_C7_title_and_note.csv,type,text
+web_appendix_table_C8.csv,Journal,text
+web_appendix_table_C8.csv,Period,text
+web_appendix_table_C8.csv,Articles in the census,int
+web_appendix_table_C8.csv,Articles scored,int
+web_appendix_table_C8.csv,Articles with an AI-generated passage,text
+web_appendix_table_C8.csv,Articles with an AI-generated or AI-assisted passage,text
+web_appendix_table_C8.csv,Words labeled as AI-generated,text
+web_appendix_table_C8.csv,Words labeled as AI-assisted,text
+web_appendix_table_C8_title_and_note.csv,key,text
+web_appendix_table_C8_title_and_note.csv,value,text
+web_appendix_table_C8_title_and_note.csv,type,text
+web_appendix_table_D1.csv,Changes,text
+web_appendix_table_D1.csv,Root mean square in 2021 (percent),float
+web_appendix_table_D1.csv,Mean error on known mixes (points),float
+web_appendix_table_D1.csv,Slope on known mixes,text
+web_appendix_table_D1.csv,Edited paragraphs as published (percent),float
+web_appendix_table_D1.csv,Proofreading minus published (points),float
+web_appendix_table_D1.csv,Language editing minus published (points),float
+web_appendix_table_D1.csv,Rewriting minus published (points),float
+web_appendix_table_D1.csv,Writing from an outline minus published (points),float
+web_appendix_table_D1.csv,Correlation with Pangram,text
+web_appendix_table_D1_title_and_note.csv,key,text
+web_appendix_table_D1_title_and_note.csv,value,text
+web_appendix_table_D1_title_and_note.csv,type,text
+web_appendix_table_D2.csv,Journal,text
+web_appendix_table_D2.csv,"Liang et al. (2025), 2021",text
+web_appendix_table_D2.csv,"Liang et al. (2025), 2022",text
+web_appendix_table_D2.csv,"Adapted, 2021",text
+web_appendix_table_D2.csv,"Adapted, 2022",text
+web_appendix_table_D2.csv,"Adapted, 2021, mean likelihood ratio minus 1",text
+web_appendix_table_D2.csv,"Adapted, 2022, mean likelihood ratio minus 1",text
+web_appendix_table_D2_title_and_note.csv,key,text
+web_appendix_table_D2_title_and_note.csv,value,text
+web_appendix_table_D2_title_and_note.csv,type,text
+web_appendix_table_D3.csv,Model,text
+web_appendix_table_D3.csv,Paragraphs sent,int
+web_appendix_table_D3.csv,Answers kept,int
+web_appendix_table_D3.csv,Answers discarded,int
+web_appendix_table_D3.csv,"Median words, original",int
+web_appendix_table_D3.csv,"Median words, answer",int
+web_appendix_table_D3.csv,No answer,int
+web_appendix_table_D3.csv,A second model in the call,int
+web_appendix_table_D3.csv,Stopped at its length limit,int
+web_appendix_table_D3.csv,Refused,int
+web_appendix_table_D3.csv,Mostly a list,int
+web_appendix_table_D3.csv,Length far from the original's,int
+web_appendix_table_D3.csv,Copied the original,int
+web_appendix_table_D3.csv,Not in English,int
+web_appendix_table_D3_title_and_note.csv,key,text
+web_appendix_table_D3_title_and_note.csv,value,text
+web_appendix_table_D3_title_and_note.csv,type,text
+web_appendix_table_D4.csv,Section,text
+web_appendix_table_D4.csv,Known share (%),float
+web_appendix_table_D4.csv,Full vocabulary,text
+web_appendix_table_D4.csv,Adjectives,text
+web_appendix_table_D4.csv,Adverbs,text
+web_appendix_table_D4.csv,Verbs,text
+web_appendix_table_D4_title_and_note.csv,key,text
+web_appendix_table_D4_title_and_note.csv,value,text
+web_appendix_table_D4_title_and_note.csv,type,text
+web_appendix_table_E1.csv,Marker,text
+web_appendix_table_E1.csv,Kind,text
+web_appendix_table_E1.csv,Source,text
+web_appendix_table_E1.csv,Models use it,text
+web_appendix_table_E1.csv,Counted by,text
+web_appendix_table_E1.csv,Matches judged correct (%),text
+web_appendix_table_E1.csv,"Trend before the release, per year",text
+web_appendix_table_E1.csv,p,text
+web_appendix_table_E1.csv,"Model text minus original, per 1,000 words",text
+web_appendix_table_E1.csv,Interval,text
+web_appendix_table_E1.csv,Model rate over original rate,text
+web_appendix_table_E1.csv,Kept,text
+web_appendix_table_E1.csv,Reason,text
+web_appendix_table_E1_title_and_note.csv,key,text
+web_appendix_table_E1_title_and_note.csv,value,text
+web_appendix_table_E1_title_and_note.csv,type,text
+web_appendix_table_G1.csv,Measure,text
+web_appendix_table_G1.csv,Editing,text
+web_appendix_table_G1.csv,Gemini 4 Hydrogen (Low),text
+web_appendix_table_G1.csv,Gemini 4 Neon (Low),text
+web_appendix_table_G1.csv,all,text
+web_appendix_table_G1.csv,claude-opus-4-5,text
+web_appendix_table_G1.csv,claude-sonnet-4-6,text
+web_appendix_table_G1.csv,claude-sonnet-5-5,text
+web_appendix_table_G1.csv,gpt-4.1-2025-04-14,text
+web_appendix_table_G1.csv,gpt-4o-2024-08-06,text
+web_appendix_table_G1.csv,gpt-5-2025-08-07,text
+web_appendix_table_G1_title_and_note.csv,key,text
+web_appendix_table_G1_title_and_note.csv,value,text
+web_appendix_table_G1_title_and_note.csv,type,text
+web_appendix_table_G2.csv,Measure,text
+web_appendix_table_G2.csv,Kind of use,text
+web_appendix_table_G2.csv,Period,text
+web_appendix_table_G2.csv,Observed,text
+web_appendix_table_G2.csv,False alarms,text
+web_appendix_table_G2.csv,Detection,text
+web_appendix_table_G2.csv,Edited paragraphs,int
+web_appendix_table_G2.csv,Corrected share,text
+web_appendix_table_G2_title_and_note.csv,key,text
+web_appendix_table_G2_title_and_note.csv,value,text
+web_appendix_table_G2_title_and_note.csv,type,text
+web_appendix_table_K1.csv,Section,text
+web_appendix_table_K1.csv,Period,text
+web_appendix_table_K1.csv,frequent,text
+web_appendix_table_K1.csv,not frequent,text
+web_appendix_table_K1_title_and_note.csv,key,text
+web_appendix_table_K1_title_and_note.csv,value,text
+web_appendix_table_K1_title_and_note.csv,type,text
+web_appendix_table_K2.csv,Section,text
+web_appendix_table_K2.csv,Period,text
+web_appendix_table_K2.csv,more similar,text
+web_appendix_table_K2.csv,less similar,text
+web_appendix_table_K2_title_and_note.csv,key,text
+web_appendix_table_K2_title_and_note.csv,value,text
+web_appendix_table_K2_title_and_note.csv,type,text
+web_appendix_table_K3.csv,Section,text
+web_appendix_table_K3.csv,Period,text
+web_appendix_table_K3.csv,shorter,text
+web_appendix_table_K3.csv,longer,text
+web_appendix_table_K3_title_and_note.csv,key,text
+web_appendix_table_K3_title_and_note.csv,value,text
+web_appendix_table_K3_title_and_note.csv,type,text
+web_appendix_table_K4.csv,Section,text
+web_appendix_table_K4.csv,Period,text
+web_appendix_table_K4.csv,research article,text
+web_appendix_table_K4.csv,review or meta-analysis,text
+web_appendix_table_K4_title_and_note.csv,key,text
+web_appendix_table_K4_title_and_note.csv,value,text
+web_appendix_table_K4_title_and_note.csv,type,text
+web_appendix_table_J1.csv,Section,text
+web_appendix_table_J1.csv,Period,text
+web_appendix_table_J1.csv,received before,text
+web_appendix_table_J1.csv,received after,text
+web_appendix_table_J1_title_and_note.csv,key,text
+web_appendix_table_J1_title_and_note.csv,value,text
+web_appendix_table_J1_title_and_note.csv,type,text
+web_appendix_table_F1.csv,Journal,text
+web_appendix_table_F1.csv,Year,text
+web_appendix_table_F1.csv,Writing,int
+web_appendix_table_F1.csv,Translation,int
+web_appendix_table_F1.csv,Research method or materials,int
+web_appendix_table_F1.csv,Not a statement of use,int
+web_appendix_table_F1.csv,None found,int
+web_appendix_table_F1.csv,Not read,int
+web_appendix_table_F1_title_and_note.csv,key,text
+web_appendix_table_F1_title_and_note.csv,value,text
+web_appendix_table_F1_title_and_note.csv,type,text
+web_appendix_table_F2.csv,Section,text
+web_appendix_table_F2.csv,Period,text
+web_appendix_table_F2.csv,states use for writing,text
+web_appendix_table_F2.csv,none,text
+web_appendix_table_F2_title_and_note.csv,key,text
+web_appendix_table_F2_title_and_note.csv,value,text
+web_appendix_table_F2_title_and_note.csv,type,text
+web_appendix_table_I8.csv,Section,text
+web_appendix_table_I8.csv,Period,text
+web_appendix_table_I8.csv,All articles,text
+web_appendix_table_I8.csv,Without articles about language models,text
+web_appendix_table_I8_title_and_note.csv,key,text
+web_appendix_table_I8_title_and_note.csv,value,text
+web_appendix_table_I8_title_and_note.csv,type,text
+web_appendix_table_I9.csv,Section,text
+web_appendix_table_I9.csv,Period,text
+web_appendix_table_I9.csv,All articles,text
+web_appendix_table_I9.csv,Without articles with scanned pages,text
+web_appendix_table_I9_title_and_note.csv,key,text
+web_appendix_table_I9_title_and_note.csv,value,text
+web_appendix_table_I9_title_and_note.csv,type,text
+web_appendix_table_I3.csv,Period,text
+web_appendix_table_I3.csv,Conceptual background,text
+web_appendix_table_I3.csv,Introduction,text
+web_appendix_table_I3.csv,Abstract,text
+web_appendix_table_I3.csv,General discussion,text
+web_appendix_table_I3.csv,"Abstract, introduction and background",text
+web_appendix_table_I3_title_and_note.csv,key,text
+web_appendix_table_I3_title_and_note.csv,value,text
+web_appendix_table_I3_title_and_note.csv,type,text
+web_appendix_table_I4.csv,Section,text
+web_appendix_table_I4.csv,Period,text
+web_appendix_table_I4.csv,JCR,text
+web_appendix_table_I4.csv,JCP,text
+web_appendix_table_I4.csv,JMR,text
+web_appendix_table_I4.csv,JM,text
+web_appendix_table_I4.csv,MKSC,text
+web_appendix_table_I4.csv,JAMS,text
+web_appendix_table_I4.csv,IJRM,text
+web_appendix_table_I4_title_and_note.csv,key,text
+web_appendix_table_I4_title_and_note.csv,value,text
+web_appendix_table_I4_title_and_note.csv,type,text
+web_appendix_table_I5.csv,Period,text
+web_appendix_table_I5.csv,Articles,int
+web_appendix_table_I5.csv,AI-generated: all passages,text
+web_appendix_table_I5.csv,AI-generated: High confidence only,text
+web_appendix_table_I5.csv,AI-assisted: all passages,text
+web_appendix_table_I5.csv,AI-assisted: High confidence only,text
+web_appendix_table_I5.csv,Words in High-confidence passages,text
+web_appendix_table_I5_title_and_note.csv,key,text
+web_appendix_table_I5_title_and_note.csv,value,text
+web_appendix_table_I5_title_and_note.csv,type,text
+web_appendix_table_I6.csv,Section,text
+web_appendix_table_I6.csv,Period,text
+web_appendix_table_I6.csv,All articles,text
+web_appendix_table_I6.csv,First 255 words of each section,text
+web_appendix_table_I6_title_and_note.csv,key,text
+web_appendix_table_I6_title_and_note.csv,value,text
+web_appendix_table_I6_title_and_note.csv,type,text
+open_detectors.csv,Detector,text
+open_detectors.csv,Online 2019 to 2022,text
+open_detectors.csv,2023,text
+open_detectors.csv,2024,text
+open_detectors.csv,2025,text
+open_detectors.csv,2026,text
+open_detectors.csv,Paragraphs as published,text
+open_detectors.csv,Proofreading,text
+open_detectors.csv,Language editing,text
+open_detectors.csv,Rewriting,text
+open_detectors.csv,Writing from an outline,text
+open_detectors_title_and_note.csv,key,text
+open_detectors_title_and_note.csv,value,text
+open_detectors_title_and_note.csv,type,text
+web_appendix_numbers.csv,key,text
+web_appendix_numbers.csv,value,text
+web_appendix_numbers.csv,type,text
+pangram_articles_by_journal_and_year.csv,journal,text
+pangram_articles_by_journal_and_year.csv,period,text
+pangram_articles_by_journal_and_year.csv,value,float
+pangram_articles_by_journal_and_year.csv,lo,float
+pangram_articles_by_journal_and_year.csv,hi,float
+pangram_articles_by_journal_and_year.csv,n,int
+pangram_articles_by_journal_and_year.csv,n_census,int
+pangram_sentences_by_journal_and_year.csv,journal,text
+pangram_sentences_by_journal_and_year.csv,period,text
+pangram_sentences_by_journal_and_year.csv,value,float
+pangram_sentences_by_journal_and_year.csv,lo,float
+pangram_sentences_by_journal_and_year.csv,hi,float
+pangram_sentences_by_journal_and_year.csv,n,int
+pangram_sentences_by_journal_and_year.csv,n_census,int
+pangram_depth_by_year.csv,period,text
+pangram_depth_by_year.csv,group,text
+pangram_depth_by_year.csv,value,float
+pangram_depth_by_year.csv,lo,float
+pangram_depth_by_year.csv,hi,float
+pangram_depth_by_year.csv,n,int
+pangram_depth_by_year.csv,n_group,float
+pangram_depth_by_year.csv,n_states,float
+flow_chart_counts.csv,key,text
+flow_chart_counts.csv,value,text
+flow_chart_counts.csv,type,text
+pangram_shares_by_half_year.csv,period,text
+pangram_shares_by_half_year.csv,n_articles,int
+pangram_shares_by_half_year.csv,incomplete,int
+pangram_shares_by_half_year.csv,articles_any_generated,float
+pangram_shares_by_half_year.csv,articles_any_generated_lo,float
+pangram_shares_by_half_year.csv,articles_any_generated_hi,float
+pangram_shares_by_half_year.csv,sentences_generated,float
+pangram_shares_by_half_year.csv,sentences_generated_lo,float
+pangram_shares_by_half_year.csv,sentences_generated_hi,float
+statements_of_use.csv,key,text
+statements_of_use.csv,value,text
+statements_of_use.csv,type,text
+median_article_length.csv,key,text
+median_article_length.csv,value,text
+median_article_length.csv,type,text
+pangram_shares_by_journal_and_year.csv,journal,text
+pangram_shares_by_journal_and_year.csv,period,text
+pangram_shares_by_journal_and_year.csv,measure,text
+pangram_shares_by_journal_and_year.csv,value,float
+pangram_shares_by_journal_and_year.csv,lo,float
+pangram_shares_by_journal_and_year.csv,hi,float
+pangram_shares_by_journal_and_year.csv,n,int
+pangram_shares_by_journal_and_year.csv,n_census,int

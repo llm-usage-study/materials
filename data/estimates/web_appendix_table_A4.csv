@@ -1,0 +1,41 @@
+Journal,Articles,2019,2020,2021,2022,2023,2024,2025,2026,All
+JCR,Research articles,40,47,68,49,59,70,66,37,436
+JCR,Full text obtained,40,47,68,49,59,70,66,37,436
+JCR,Text checked against the PDF,40,47,68,49,59,70,66,37,436
+JCR,Scored by Pangram,40,47,68,49,59,70,66,37,436
+JCR,In the distributional estimate,39,47,67,49,57,70,66,37,432
+JCP,Research articles,50,41,56,41,53,39,31,24,335
+JCP,Full text obtained,50,41,56,41,53,39,31,24,335
+JCP,Text checked against the PDF,50,41,56,41,53,39,31,24,335
+JCP,Scored by Pangram,50,41,56,41,53,39,31,24,335
+JCP,In the distributional estimate,50,41,56,41,53,39,31,24,335
+JMR,Research articles,63,63,61,74,74,34,58,69,496
+JMR,Full text obtained,63,63,61,74,74,34,58,69,496
+JMR,Text checked against the PDF,63,63,61,74,74,34,58,69,496
+JMR,Scored by Pangram,62,61,60,72,71,34,58,62,480
+JMR,In the distributional estimate,63,63,61,73,74,34,57,69,494
+JM,Research articles,41,54,71,38,47,43,67,85,446
+JM,Full text obtained,41,54,71,38,47,43,67,85,446
+JM,Text checked against the PDF,41,54,71,38,47,43,67,85,446
+JM,Scored by Pangram,41,54,71,38,47,43,67,84,445
+JM,In the distributional estimate,40,54,71,38,46,43,67,85,444
+MKSC,Research articles,61,57,59,79,48,72,55,56,487
+MKSC,Full text obtained,61,57,59,79,48,72,55,56,487
+MKSC,Text checked against the PDF,61,57,11,58,48,72,55,56,418
+MKSC,Scored by Pangram,61,57,11,16,19,62,52,56,334
+MKSC,In the distributional estimate,61,56,59,78,47,71,54,56,482
+JAMS,Research articles,79,38,53,85,68,67,48,94,532
+JAMS,Full text obtained,79,38,53,85,68,67,48,94,532
+JAMS,Text checked against the PDF,79,38,53,85,68,67,48,94,532
+JAMS,Scored by Pangram,24,24,24,24,24,24,24,24,192
+JAMS,In the distributional estimate,79,38,53,85,68,67,48,94,532
+IJRM,Research articles,47,73,61,43,40,66,66,52,448
+IJRM,Full text obtained,47,73,61,43,40,66,66,52,448
+IJRM,Text checked against the PDF,47,73,61,43,40,66,66,50,446
+IJRM,Scored by Pangram,26,26,25,24,25,24,24,24,198
+IJRM,In the distributional estimate,47,72,61,43,40,66,66,52,447
+All,Research articles,381,373,429,409,389,391,391,417,3180
+All,Full text obtained,381,373,429,409,389,391,391,417,3180
+All,Text checked against the PDF,381,373,381,388,389,391,391,415,3109
+All,Scored by Pangram,304,310,315,264,298,296,322,311,2420
+All,In the distributional estimate,379,371,428,407,385,390,389,417,3166

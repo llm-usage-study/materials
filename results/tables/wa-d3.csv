@@ -1,0 +1,9 @@
+Model,Paragraphs sent,Answers kept,Answers discarded,"Median words, original","Median words, answer",No answer,A second model in the call,Stopped at its length limit,Refused,Mostly a list,Length far from the original's,Copied the original,Not in English
+GPT-4o,2800,2763,37,157,452,0,0,0,0,30,7,0,0
+GPT-4.1,2800,2792,8,157,427,0,0,0,0,8,0,0,0
+GPT-5,2800,2169,631,163,534,0,0,0,0,499,132,0,0
+Claude Opus 4.5,2800,2731,69,159,275,0,0,0,0,69,0,0,0
+Claude Sonnet 4.6,2800,2782,18,158,352,0,0,0,0,9,9,0,0
+Claude Sonnet 5.5,2800,2794,6,157,382,0,0,0,1,3,2,0,0
+Gemini 4 Neon,2800,2798,2,157,198,0,0,0,0,2,0,0,0
+Gemini 4 Hydrogen,2800,2788,12,157,199,0,0,0,0,12,0,0,0

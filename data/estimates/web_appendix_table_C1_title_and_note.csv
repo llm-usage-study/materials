@@ -1,0 +1,3 @@
+key,value,type
+title,"PANGRAM 4.1 ON ARTICLES ONLINE FROM 2019 TO 2022, BY JOURNAL AND YEAR",text
+note,"No language model of the kind Pangram detects was available to the authors of these articles, so every passage labelled AI-generated or AI-assisted is a false positive. The rows for all journals cover every text that Pangram scored in the seven journals.",text
